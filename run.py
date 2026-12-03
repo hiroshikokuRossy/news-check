@@ -62,26 +62,41 @@ def is_aeon(title, c):
     return any(w in t for w in c["title_words"])
 
 
-def posts(cat_queries, n, errors, label, match):
-    items = []
-    for q in cat_queries:
-        for fn, name in ((feeds.note_search, "note"), (feeds.hatena_search, "はてな")):
-            try:
-                items += fn(q)
-            except Exception as e:  # noqa: BLE001
-                errors.append(f"投稿（{label}・{name}「{q}」）の取得に失敗（{type(e).__name__}）")
-                print(f"  投稿 {name} {q}: {e}")
-            time.sleep(1)
-    items = [x for x in items if match(x["title"])]
+def posts(cfg, n, errors, label, match, exclude):
+    """note のハッシュタグ新着を優先し、足りなければ Googleニュース経由の note 投稿で補う。"""
     now = datetime.now(JST)
-    seen, out = set(), []
-    for x in sorted(items, key=lambda x: x["published"] or now, reverse=True):
-        k = norm(x["title"])
-        if k in seen:
-            continue
-        seen.add(k)
-        out.append(x)
-    return out[:n]
+    tagged, searched = [], []
+    for tag in cfg["hashtags"]:
+        try:
+            tagged += feeds.note_hashtag(tag)
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"投稿（{label}・note #{tag}）の取得に失敗（{type(e).__name__}）")
+            print(f"  note #{tag}: {e}")
+        time.sleep(1)
+    for q in cfg["search"]:
+        try:
+            searched += [x for x in feeds.note_via_google(q) if match(x["title"])]
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"投稿（{label}・note検索「{q}」）の取得に失敗（{type(e).__name__}）")
+            print(f"  note検索 {q}: {e}")
+        time.sleep(1)
+
+    def ok(x):
+        if any(w in x["title"] for w in exclude):
+            return False
+        return not x["published"] or now - x["published"] <= timedelta(days=3)
+
+    out, seen = [], set()
+    for group in (tagged, searched):
+        for x in sorted(filter(ok, group), key=lambda x: x["published"] or now, reverse=True):
+            k = norm(x["title"])
+            if k in seen or x["url"] in seen:
+                continue
+            seen.update({k, x["url"]})
+            out.append(x)
+    out = out[:n]
+    out.sort(key=lambda x: x["published"] or now, reverse=True)
+    return [{k: v for k, v in x.items() if k != "tag"} for x in out]
 
 
 def ser(items):
@@ -113,8 +128,8 @@ def main():
 
     print("つぶやき・投稿")
     pc = CFG["posts"]
-    posts_agri = posts(pc["agri"], pc["per_category"], errors, "農業", lambda t: is_agri(t, CFG["agri"]))
-    posts_aeon = posts(pc["aeon"], pc["per_category"], errors, "イオン", lambda t: is_aeon(t, CFG["aeon"]))
+    posts_agri = posts(pc["agri"], pc["per_category"], errors, "農業", lambda t: is_agri(t, CFG["agri"]), [])
+    posts_aeon = posts(pc["aeon"], pc["per_category"], errors, "イオン", lambda t: is_aeon(t, CFG["aeon"]), CFG["aeon"]["exclude_words"])
     print(f"  農業 {len(posts_agri)} 件 / イオン {len(posts_aeon)} 件")
 
     print("面白トピック")

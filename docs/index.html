@@ -96,16 +96,21 @@ const store = {
 let dates = [], data = null, tab = store.get("tab") || "agri";
 if (!TABS.some(t => t.id === tab)) tab = "agri";
 
-function fmtTime(iso, day){
+// 端末の時間帯に関係なく、日本時間で表示する
+const jst = iso => new Date(new Date(iso).getTime() + 9*3600e3);
+function fmtTime(iso){
   if (!iso) return "";
-  const d = new Date(iso);
-  const md = `${d.getMonth()+1}/${d.getDate()}`;
-  const hm = `${d.getHours()}:${String(d.getMinutes()).padStart(2,"0")}`;
-  return `${md} ${hm}`;
+  const d = jst(iso);
+  return `${d.getUTCMonth()+1}/${d.getUTCDate()} ${d.getUTCHours()}:${String(d.getUTCMinutes()).padStart(2,"0")}`;
+}
+function fmtTraffic(t){
+  const n = t.traffic_n || 0;
+  if (n >= 10000) return `${(n/10000).toLocaleString("ja-JP")}万+`;
+  return n ? `${n.toLocaleString("ja-JP")}+` : (t.traffic || "");
 }
 function fmtDay(s){
-  const d = new Date(s + "T00:00:00+09:00");
-  return `${d.getMonth()+1}月${d.getDate()}日（${"日月火水木金土"[d.getDay()]}）`;
+  const d = new Date(s + "T00:00:00Z");
+  return `${d.getUTCMonth()+1}月${d.getUTCDate()}日（${"日月火水木金土"[d.getUTCDay()]}）`;
 }
 function list(items, empty, opts={}){
   if (!items || !items.length) return `<p class="empty">${esc(empty)}</p>`;
@@ -133,7 +138,7 @@ function render(){
   h += `<div class="buzz"><h2>いまバズっているキーワード</h2>`;
   h += tr.length ? `<ol>${tr.map((t,i) => `<li style="flex-wrap:wrap"><span class="rank">${i+1}</span>
       <a href="${esc(t.url)}" target="_blank" rel="noopener noreferrer">${esc(t.keyword)}</a>
-      <span class="tr">検索 ${esc(t.traffic)}</span>
+      <span class="tr">検索 ${esc(fmtTraffic(t))}</span>
       ${t.news && t.news[0] ? `<p class="rel" style="flex-basis:100%"><a href="${esc(t.news[0].url)}" target="_blank" rel="noopener noreferrer">${esc(t.news[0].title)}</a></p>` : ""}
     </li>`).join("")}</ol>` : `<p class="m">取得できませんでした</p>`;
   h += `</div>`;

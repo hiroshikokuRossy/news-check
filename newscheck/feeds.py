@@ -104,32 +104,19 @@ def google_trends(url, count):
     return rows[:count]
 
 
-def note_search(query, size=20):
-    """note の検索（新着順）。"""
-    q = urllib.parse.quote(query)
-    url = f"https://note.com/api/v3/searches?context=note&q={q}&size={size}&start=0&sort=new"
-    data = json.loads(get(url))
-    notes = (data.get("data") or {}).get("notes") or {}
-    out = []
-    for n in notes.get("contents") or []:
-        user = n.get("user") or {}
-        key, urlname = n.get("key"), user.get("urlname")
-        if not (key and urlname and n.get("name")):
-            continue
-        out.append({
-            "title": n["name"].strip(),
-            "source": "note・" + (user.get("nickname") or urlname),
-            "url": n.get("note_url") or f"https://note.com/{urlname}/n/{key}",
-            "published": parse_date(n.get("publish_at")),
-        })
-    return out
-
-
-def hatena_search(query):
-    """はてなブックマークの新着検索（ブログ・記事）。"""
-    q = urllib.parse.quote(query)
-    url = f"https://b.hatena.ne.jp/q/{q}?target=all&date_range=1w&sort=recent&mode=rss"
+def note_hashtag(tag):
+    """note のハッシュタグの新着（RSS）。そのタグが付いた投稿なので、見出しにキーワードが無くても関連とみなす。"""
+    url = f"https://note.com/hashtag/{urllib.parse.quote(tag)}/rss"
     items = parse_rss(get(url))
     for x in items:
-        x["source"] = "はてなブックマーク・" + (urllib.parse.urlparse(x["url"]).netloc or "")
+        x["source"] = "note"
+        x["tag"] = tag
+    return items
+
+
+def note_via_google(query):
+    """Googleニュース経由で note.com の投稿を探す（ハッシュタグで足りないときの補い）。"""
+    items = google_news(f"site:note.com {query}")
+    for x in items:
+        x["source"] = "note" + ("・" + x["source"] if x["source"] and x["source"] != "note（ノート）" else "")
     return items
