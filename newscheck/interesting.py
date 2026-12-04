@@ -1,116 +1,64 @@
-"""面白トピック：世界のニュース見出しから、Claude が10個を選ぶ。
+"""面白トピック：世界の「珍しくて注目すべきなのに、あまり話題になっていない」記事を、毎日10個選ぶ。
 
-ANTHROPIC_API_KEY が無いときは何もしない（空の一覧を返す）。
+料金のかかるサービスは使わない。Googleニュース（日本語）を「世界初」「新種」などの切り口で検索し、
+次の決まりで選ぶ。
+- 政治・事件事故・スポーツ・芸能・相場などの大きな話題の語を含む見出しは外す
+- 同じ話題を報じる媒体が少ないもの（＝あまり話題になっていない）を優先する
+- 切り口と媒体が偏らないよう、それぞれ2件までにする
 """
-import json
-import os
+import time
 
-from .feeds import parse_rss, get
-
-MODEL = "claude-opus-5-5"
-
-SYSTEM = """あなたは、日本の読者のために毎朝「面白トピック」を選ぶ編集者です。
-世界で起きていることのうち、珍しくて注目すべきなのに、あまり話題になっていないものを選びます。
-選び方はあなたの感覚に任されています。あなた自身が面白いと思えるものを、自由に選んでください。
-大きく報道されている政治・戦争・株価・大事故の続報や、有名人のゴシップは避けてください。
-分野（科学、自然、文化、技術、各地の暮らし、歴史の発見など）が偏らないようにしてください。"""
+from .feeds import google_news
 
 
-def _candidates(feeds, limit=300):
-    seen, out = set(), []
-    for url in feeds:
-        try:
-            items = parse_rss(get(url))
-        except Exception as e:  # noqa: BLE001
-            print(f"  面白トピック候補の取得に失敗: {url} ({e})")
-            continue
-        for x in items[:60]:
-            key = x["title"].lower()[:80]
-            if key in seen:
-                continue
-            seen.add(key)
-            if not x["source"]:
-                from urllib.parse import urlparse
-                x["source"] = urlparse(x["url"]).netloc.replace("www.", "")
-            out.append(x)
-    return out[:limit]
+def _bigrams(s):
+    s = "".join(s.split())
+    return {s[i:i + 2] for i in range(len(s) - 1)}
+
+
+def _similar(a, b):
+    if not a or not b:
+        return False
+    return len(a & b) / min(len(a), len(b)) >= 0.5
 
 
 def pick(cfg):
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("  ANTHROPIC_API_KEY が未設定のため、面白トピックは省略")
-        return [], "ANTHROPIC_API_KEY 未設定"
-    cands = _candidates(cfg["feeds"])
-    if not cands:
-        return [], "候補の見出しを取得できず"
     count = cfg.get("count", 10)
-    lines = "\n".join(f"{i}. {c['title']}（{c['source']}）" for i, c in enumerate(cands))
-    prompt = (
-        f"以下は今朝集めた世界のニュース見出し {len(cands)} 件です。\n"
-        f"この中から面白トピックを {count} 個選び、番号と、日本語の短い見出し（40字以内）、"
-        "なぜ面白いかの一言（30字以内）を返してください。見出しは元の記事の内容を変えずに訳してください。\n\n"
-        + lines
-    )
-    schema = {
-        "type": "object",
-        "properties": {
-            "picks": {
-                "type": "array",
-                "items": {
-                    "type": "object",
-                    "properties": {
-                        "index": {"type": "integer"},
-                        "title_ja": {"type": "string"},
-                        "why": {"type": "string"},
-                    },
-                    "required": ["index", "title_ja", "why"],
-                    "additionalProperties": False,
-                },
-            }
-        },
-        "required": ["picks"],
-        "additionalProperties": False,
-    }
-
-    import anthropic
-
-    client = anthropic.Anthropic()
-    try:
-        resp = client.beta.messages.create(
-            model=MODEL,
-            max_tokens=16000,
-            betas=["server-side-fallback-2026-07-01"],
-            fallbacks="default",
-            system=SYSTEM,
-            output_config={"effort": "medium", "format": {"type": "json_schema", "schema": schema}},
-            messages=[{"role": "user", "content": prompt}],
-        )
-    except anthropic.APIStatusError as e:
-        print(f"  Claude API エラー: {e.status_code} {e.message}")
-        return [], f"Claude API エラー（{e.status_code}）"
-    except anthropic.APIConnectionError as e:
-        print(f"  Claude API に接続できず: {e}")
-        return [], "Claude API に接続できず"
-    if resp.stop_reason == "refusal":
-        return [], "Claude が選定を断った"
-    text = next((b.text for b in resp.content if b.type == "text"), "")
-    try:
-        picks = json.loads(text)["picks"]
-    except (ValueError, KeyError):
-        return [], "Claude の返答を読み取れず"
-    out, used = [], set()
-    for p in picks:
-        i = p.get("index")
-        if not isinstance(i, int) or not 0 <= i < len(cands) or i in used:
+    exclude = cfg["exclude_words"]
+    per_theme, per_source = cfg.get("per_theme", 2), cfg.get("per_source", 2)
+    cands, errors = [], []
+    for theme in cfg["themes"]:
+        try:
+            items = google_news(theme["query"])
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"「{theme['label']}」（{type(e).__name__}）")
             continue
-        used.add(i)
-        c = cands[i]
-        out.append({
-            "title": p["title_ja"].strip() or c["title"],
-            "original_title": c["title"],
-            "why": p.get("why", "").strip(),
-            "source": c["source"],
-            "url": c["url"],
-            "published": c["published"],
-        })
-    return out[:count], None
+        for x in items:
+            x["why"] = theme["label"]
+        cands += items
+        time.sleep(1)
+    if not cands:
+        return [], "取得できず" + ("：" + "、".join(errors) if errors else "")
+
+    for x in cands:
+        x["_bg"] = _bigrams(x["title"])
+    # 何媒体がその話題を報じているか（似た見出しの数）
+    for x in cands:
+        x["_cover"] = len({y["source"] for y in cands if _similar(x["_bg"], y["_bg"])})
+
+    ok = [x for x in cands if not any(w in x["title"] for w in exclude) and len(x["title"]) >= 12]
+    ok.sort(key=lambda x: (x["_cover"], -(x["published"].timestamp() if x["published"] else 0)))
+
+    out, themes, sources, picked = [], {}, {}, []
+    for x in ok:
+        if themes.get(x["why"], 0) >= per_theme or sources.get(x["source"], 0) >= per_source:
+            continue
+        if any(_similar(x["_bg"], p) for p in picked):
+            continue
+        themes[x["why"]] = themes.get(x["why"], 0) + 1
+        sources[x["source"]] = sources.get(x["source"], 0) + 1
+        picked.append(x["_bg"])
+        out.append({k: v for k, v in x.items() if not k.startswith("_")})
+        if len(out) >= count:
+            break
+    return out, None

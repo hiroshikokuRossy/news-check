@@ -1,10 +1,8 @@
 """ニュース・話題チェック：毎朝の取得と保存。
 
 使い方: python run.py            （今日の分を取得して docs/data/ に保存）
-        python run.py --no-claude（面白トピックを省略）
 """
 import json
-import sys
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
@@ -104,7 +102,6 @@ def ser(items):
 
 
 def main():
-    use_claude = "--no-claude" not in sys.argv
     now = datetime.now(JST)
     day = now.strftime("%Y-%m-%d")
     errors = []
@@ -133,12 +130,10 @@ def main():
     print(f"  農業 {len(posts_agri)} 件 / イオン {len(posts_aeon)} 件")
 
     print("面白トピック")
-    interesting, why_empty = [], None
-    if use_claude:
-        from newscheck.interesting import pick
-        interesting, why_empty = pick(CFG["interesting"])
-        if why_empty:
-            errors.append(f"面白トピック：{why_empty}")
+    from newscheck.interesting import pick
+    interesting, why_empty = pick(CFG["interesting"])
+    if why_empty:
+        errors.append(f"面白トピック：{why_empty}")
     print(f"  {len(interesting)} 件")
 
     out = {

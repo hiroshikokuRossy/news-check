@@ -24,12 +24,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: 必要なライブラリを入れる
-        run: pip install -r requirements.txt
       - name: 見出しを取得して保存
         env:
           TZ: Asia/Tokyo
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python run.py
       - name: データを保存
         run: |

@@ -150,17 +150,95 @@
     "per_category": 10
   },
   "interesting": {
+    "_説明": "面白トピックの切り口（Googleニュースで直近1日を検索）と、外す語。料金のかかるサービスは使わない",
     "count": 10,
-    "feeds": [
-      "https://news.google.com/rss/headlines/section/topic/WORLD?hl=en-US&gl=US&ceid=US:en",
-      "https://news.google.com/rss/headlines/section/topic/SCIENCE?hl=en-US&gl=US&ceid=US:en",
-      "https://news.google.com/rss/headlines/section/topic/WORLD?hl=ja&gl=JP&ceid=JP:ja",
-      "https://news.google.com/rss/search?q=%22first+ever%22+OR+discovered+OR+unusual+OR+rare+when:1d&hl=en-US&gl=US&ceid=US:en",
-      "https://feeds.bbci.co.uk/news/world/rss.xml",
-      "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-      "https://phys.org/rss-feed/",
-      "https://www.sciencedaily.com/rss/top.xml",
-      "https://www.theguardian.com/world/rss"
+    "per_theme": 2,
+    "per_source": 2,
+    "themes": [
+      {
+        "label": "世界初",
+        "query": "世界初"
+      },
+      {
+        "label": "新種",
+        "query": "新種 発見"
+      },
+      {
+        "label": "珍しい",
+        "query": "珍しい 海外"
+      },
+      {
+        "label": "研究で判明",
+        "query": "研究チーム 発見"
+      },
+      {
+        "label": "考古学",
+        "query": "遺跡 発見 OR 化石 発見"
+      },
+      {
+        "label": "宇宙",
+        "query": "宇宙 観測 発見"
+      },
+      {
+        "label": "生きもの",
+        "query": "動物 珍しい OR 絶滅危惧"
+      },
+      {
+        "label": "ギネス記録",
+        "query": "ギネス世界記録"
+      },
+      {
+        "label": "海外の暮らし",
+        "query": "海外 ユニーク"
+      },
+      {
+        "label": "謎",
+        "query": "謎 解明"
+      }
+    ],
+    "exclude_words": [
+      "首相",
+      "大統領",
+      "政府",
+      "選挙",
+      "議員",
+      "内閣",
+      "戦争",
+      "ミサイル",
+      "攻撃",
+      "軍",
+      "殺人",
+      "逮捕",
+      "容疑",
+      "事件",
+      "事故",
+      "死亡",
+      "死去",
+      "火災",
+      "地震",
+      "株価",
+      "円安",
+      "円高",
+      "日経平均",
+      "野球",
+      "サッカー",
+      "五輪",
+      "大谷",
+      "芸能",
+      "俳優",
+      "アイドル",
+      "結婚",
+      "不倫",
+      "ドラマ",
+      "映画",
+      "アニメ",
+      "ゲーム",
+      "セール",
+      "クーポン",
+      "PR TIMES",
+      "発売",
+      "キャンペーン",
+      "求人"
     ]
   },
   "trends": {
