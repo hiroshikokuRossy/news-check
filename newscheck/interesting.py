@@ -16,10 +16,10 @@ def _bigrams(s):
     return {s[i:i + 2] for i in range(len(s) - 1)}
 
 
-def _similar(a, b):
+def _similar(a, b, th=0.5):
     if not a or not b:
         return False
-    return len(a & b) / min(len(a), len(b)) >= 0.5
+    return len(a & b) / min(len(a), len(b)) >= th
 
 
 def pick(cfg):
@@ -53,7 +53,7 @@ def pick(cfg):
     for x in ok:
         if themes.get(x["why"], 0) >= per_theme or sources.get(x["source"], 0) >= per_source:
             continue
-        if any(_similar(x["_bg"], p) for p in picked):
+        if any(_similar(x["_bg"], p, 0.3) for p in picked):
             continue
         themes[x["why"]] = themes.get(x["why"], 0) + 1
         sources[x["source"]] = sources.get(x["source"], 0) + 1
