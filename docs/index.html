@@ -61,6 +61,9 @@ ul.list a:active{background:var(--accent-soft)}
 .m{display:block;font-size:12px;color:var(--sub);margin-top:2px}
 .why{display:block;font-size:13px;color:var(--accent);margin-top:2px}
 .empty{color:var(--sub);font-size:14px;padding:14px 12px;background:var(--card);border:1px dashed var(--line);border-radius:12px}
+section h2 .note{font-weight:400;font-size:12px;margin-left:8px}
+.more{margin-top:18px}
+.more summary{cursor:pointer;color:var(--accent);font-size:14px;padding:8px 0}
 .errs{margin-top:24px;font-size:12px;color:var(--sub)}
 .errs summary{cursor:pointer}
 .msg{padding:40px 0;text-align:center;color:var(--sub)}
@@ -117,12 +120,20 @@ function list(items, empty, opts={}){
   return `<ul class="list">${items.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">
     <span class="t">${esc(x.title)}</span>
     ${opts.why && x.why ? `<span class="why">${esc(x.why)}</span>` : ""}
-    <span class="m">${esc([x.source, fmtTime(x.published)].filter(Boolean).join("・"))}</span>
+    <span class="m">${esc([x.source, x.count > 1 ? `ほか${x.count-1}媒体` : "", fmtTime(x.published)].filter(Boolean).join("・"))}</span>
   </a></li>`).join("")}</ul>`;
+}
+const shown = v => Array.isArray(v) ? v.length : (v.top.length + v.rare.length);
+function news(v, name){
+  if (Array.isArray(v)) return `<section>${list(v, `この日の${name}の記事はありません`)}</section>`;
+  let h = `<section><h2>主な話題<span class="note">多くの媒体が報じたもの</span></h2>${list(v.top, "複数の媒体が報じた話題はありません")}</section>`;
+  h += `<section><h2>めずらしいネタ<span class="note">ふだんの見出しに出てこない話題</span></h2>${list(v.rare, "ありません")}</section>`;
+  if (v.rest.length) h += `<details class="more"><summary>その他 ${v.rest.length}件を見る</summary>${list(v.rest, "")}</details>`;
+  return h;
 }
 function counts(){
   if (!data) return {};
-  return {agri: data.agri.length, aeon: data.aeon.length,
+  return {agri: shown(data.agri), aeon: shown(data.aeon),
     posts: data.posts.agri.length + data.posts.aeon.length, fun: data.interesting.length};
 }
 function renderTabs(){
@@ -142,8 +153,8 @@ function render(){
       ${t.news && t.news[0] ? `<p class="rel" style="flex-basis:100%"><a href="${esc(t.news[0].url)}" target="_blank" rel="noopener noreferrer">${esc(t.news[0].title)}</a></p>` : ""}
     </li>`).join("")}</ol>` : `<p class="m">取得できませんでした</p>`;
   h += `</div>`;
-  if (tab === "agri") h += `<section>${list(data.agri, "この日の農業の記事はありません")}</section>`;
-  if (tab === "aeon") h += `<section>${list(data.aeon, "この日のイオングループの記事はありません")}</section>`;
+  if (tab === "agri") h += news(data.agri, "農業");
+  if (tab === "aeon") h += news(data.aeon, "イオングループ");
   if (tab === "posts") h += `<section><h2>イオン・イオングループ</h2>${list(data.posts.aeon, "投稿はありません")}
     <h2>農業</h2>${list(data.posts.agri, "投稿はありません")}</section>`;
   if (tab === "fun") h += `<section>${list(data.interesting, "この日の面白トピックはありません", {why:true})}</section>`;

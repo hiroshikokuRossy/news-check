@@ -7,13 +7,13 @@ import time
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from newscheck import feeds
+from newscheck import feeds, select
 from newscheck.feeds import JST
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "docs" / "data"
 CFG = json.loads((ROOT / "config" / "sources.json").read_text(encoding="utf-8"))
-WINDOW = timedelta(hours=30)  # 前日分（前日の朝5時以降）を確実に含める幅
+WINDOW = timedelta(hours=30)  # 取得時の大まかな幅。最終的には select.py で直近24時間に絞る
 
 
 def norm(t):
@@ -60,7 +60,7 @@ def is_aeon(title, c):
     return any(w in t for w in c["title_words"])
 
 
-def posts(cfg, n, errors, label, match, exclude):
+def posts(cfg, n, errors, label, match, exclude, history):
     """note のハッシュタグ新着を優先し、足りなければ Googleニュース経由の note 投稿で補う。"""
     now = datetime.now(JST)
     tagged, searched = [], []
@@ -80,9 +80,9 @@ def posts(cfg, n, errors, label, match, exclude):
         time.sleep(1)
 
     def ok(x):
-        if any(w in x["title"] for w in exclude):
+        if any(w in x["title"] for w in exclude) or history.seen(x["title"]):
             return False
-        return not x["published"] or now - x["published"] <= timedelta(days=3)
+        return bool(x["published"]) and now - x["published"] <= select.FRESH
 
     out, seen = [], set()
     for group in (tagged, searched):
@@ -98,6 +98,8 @@ def posts(cfg, n, errors, label, match, exclude):
 
 
 def ser(items):
+    if isinstance(items, dict):
+        return {k: ser(v) for k, v in items.items()}
     return [{**x, "published": x["published"].isoformat(timespec="minutes") if x.get("published") else None} for x in items]
 
 
@@ -105,14 +107,18 @@ def main():
     now = datetime.now(JST)
     day = now.strftime("%Y-%m-%d")
     errors = []
+    history = select.History(select.load_history(DATA, day))
+    sc = CFG["select"]
 
     print("農業の記事")
     agri = [x for x in dedupe_sort(collect(CFG["agri"]["queries"], errors, "農業"), now) if is_agri(x["title"], CFG["agri"])]
-    print(f"  {len(agri)} 件")
+    agri = select.split(agri, now, history, sc["top"], sc["rare"])
+    print("  " + " / ".join(f"{k} {len(v)}" for k, v in agri.items()))
 
     print("イオングループの記事")
     aeon = [x for x in dedupe_sort(collect(CFG["aeon"]["queries"], errors, "イオン"), now) if is_aeon(x["title"], CFG["aeon"])]
-    print(f"  {len(aeon)} 件")
+    aeon = select.split(aeon, now, history, sc["top"], sc["rare"])
+    print("  " + " / ".join(f"{k} {len(v)}" for k, v in aeon.items()))
 
     print("バズっているキーワード")
     try:
@@ -125,13 +131,16 @@ def main():
 
     print("つぶやき・投稿")
     pc = CFG["posts"]
-    posts_agri = posts(pc["agri"], pc["per_category"], errors, "農業", lambda t: is_agri(t, CFG["agri"]), [])
-    posts_aeon = posts(pc["aeon"], pc["per_category"], errors, "イオン", lambda t: is_aeon(t, CFG["aeon"]), CFG["aeon"]["exclude_words"])
+    posts_agri = posts(pc["agri"], pc["per_category"], errors, "農業", lambda t: is_agri(t, CFG["agri"]), [], history)
+    posts_aeon = posts(pc["aeon"], pc["per_category"], errors, "イオン", lambda t: is_aeon(t, CFG["aeon"]), CFG["aeon"]["exclude_words"], history)
     print(f"  農業 {len(posts_agri)} 件 / イオン {len(posts_aeon)} 件")
 
     print("面白トピック")
     from newscheck.interesting import pick
-    interesting, why_empty = pick(CFG["interesting"])
+    interesting, why_empty = pick(
+        CFG["interesting"],
+        keep=lambda x: bool(x["published"]) and now - x["published"] <= select.FRESH and not history.seen(x["title"]),
+    )
     if why_empty:
         errors.append(f"面白トピック：{why_empty}")
     print(f"  {len(interesting)} 件")

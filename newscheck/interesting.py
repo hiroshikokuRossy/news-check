@@ -3,6 +3,7 @@
 料金のかかるサービスは使わない。Googleニュース（日本語）を「世界初」「新種」などの切り口で検索し、
 次の決まりで選ぶ。
 - 政治・事件事故・スポーツ・芸能・相場などの大きな話題の語を含む見出しは外す
+- 直近24時間に出て、過去の日に載せていないものだけにする
 - 同じ話題を報じる媒体が少ないもの（＝あまり話題になっていない）を優先する
 - 切り口と媒体が偏らないよう、それぞれ2件までにする
 """
@@ -22,7 +23,7 @@ def _similar(a, b, th=0.5):
     return len(a & b) / min(len(a), len(b)) >= th
 
 
-def pick(cfg):
+def pick(cfg, keep=lambda x: True):
     count = cfg.get("count", 10)
     exclude = cfg["exclude_words"]
     per_theme, per_source = cfg.get("per_theme", 2), cfg.get("per_source", 2)
@@ -46,7 +47,7 @@ def pick(cfg):
     for x in cands:
         x["_cover"] = len({y["source"] for y in cands if _similar(x["_bg"], y["_bg"])})
 
-    ok = [x for x in cands if not any(w in x["title"] for w in exclude) and len(x["title"]) >= 12]
+    ok = [x for x in cands if keep(x) and not any(w in x["title"] for w in exclude) and len(x["title"]) >= 12]
     ok.sort(key=lambda x: (x["_cover"], -(x["published"].timestamp() if x["published"] else 0)))
 
     out, themes, sources, picked = [], {}, {}, []
