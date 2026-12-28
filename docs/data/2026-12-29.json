@@ -1,30 +1,7 @@
 {
  "date": "2026-12-29",
- "updated_at": "2026-12-29T04:52+09:00",
+ "updated_at": "2026-12-29T05:39+09:00",
  "trends": [
-  {
-   "keyword": "天気予報 雪",
-   "traffic": "2000+",
-   "traffic_n": 2000,
-   "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1%20%E9%9B%AA",
-   "news": [
-    {
-     "title": "年末年始の天気 年越しは全国的な荒天警戒 年明け2〜3日は大雪のおそれ",
-     "url": "https://weathernews.jp/news/202612/280191/",
-     "source": "ウェザーニュース"
-    },
-    {
-     "title": "大みそかから元日にかけて発達しながら日本列島を縦断する低気圧に注意（饒村曜） - エキスパート",
-     "url": "https://news.yahoo.co.jp/expert/articles/38ad033a37ae8e3a98a6a41bc1136b1ad951a056",
-     "source": "Yahoo!ニュース"
-    },
-    {
-     "title": "【警報級の大雪】元日は京都・兵庫・長野、2日（土）は北海道・新潟など8道県で警報級の大雪のおそれ Uターンに影響か【雪・雨シミュレーションと全国16日間天気予報】気象庁",
-     "url": "https://newsdig.tbs.co.jp/articles/gallery/3188289",
-     "source": "TBS NEWS DIG"
-    }
-   ]
-  },
   {
    "keyword": "ジョゼ モウリーニョ",
    "traffic": "2000+",
@@ -70,6 +47,29 @@
      "source": "BANGER!!!（バンガー!!!）映画評論・情報サイト"
     }
    ]
+  },
+  {
+   "keyword": "アベンジャーズ",
+   "traffic": "500+",
+   "traffic_n": 500,
+   "url": "https://www.google.com/search?q=%E3%82%A2%E3%83%99%E3%83%B3%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%BA",
+   "news": [
+    {
+     "title": "北米映画興収、7年ぶり100億ドル突破 『アベンジャーズ』V2、『ジュマンジ』も記録更新（リアルサウンド）",
+     "url": "https://news.yahoo.co.jp/articles/1280c1861c80a7413db18b55185dedf677bf478d",
+     "source": "Yahoo!ニュース"
+    },
+    {
+     "title": "森川智之、海外からの\"日本語版\"絶賛に「びっくり」 亡き盟友・藤原啓治さんへの思い…吹き替えでの心得とは",
+     "url": "https://encount.press/archives/1123212/",
+     "source": "ENCOUNT"
+    },
+    {
+     "title": "「アベンジャーズ」新作、北米映画興収2週連続首位－酷評も客足堅調",
+     "url": "https://newsdig.tbs.co.jp/articles/withbloomberg/3188638?display=1",
+     "source": "TBS NEWS DIG"
+    }
+   ]
   }
  ],
  "agri": {
@@ -80,6 +80,7 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DTVJIZW5kdklSS3hpbkI5RGxSeWV5YklVOHZGc3lscVFlUTBMOWtEcEVnVmttQnBnNEZXQ0ZadmRFQnJTNVMtSVE1SURXdWwybzRxZGo1RmxOTDZLaEtFbTZn?oc=5",
     "published": "2026-12-28T15:00+09:00",
     "also": [
+     "【画像】【オリジナルブランド13店舗】地産地消メニューをリニューアル 1/14",
      "【オリジナルブランド13店舗】地産地消メニューをリニューアル",
      "グリーンズ、オリジナルブランド13店舗で地産地消メニューを刷新"
     ],
@@ -112,6 +113,28 @@
     "rarity": 0.17
    },
    {
+    "title": "漆こし紙で羊の貼り絵作り 農業科学博物館・北上【岩手】（岩手日日新聞社）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOLVQwYWN0S3dDbXdFWU5Da3dwM1BtWS1pb2t4M25qYjJBUHRWUi0teS1WXzFUTWs3bjN2LUJpYmVnb0VzR1ZFeFVIeWtQT1dlNmozQVdsTm1MZzR0b3J1OFZ2ajRtRW44ZWo2TkdUVWRUUTUzeU9ONHJVamh5dms?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [
+     "漆こし紙で羊の貼り絵作り 農業科学博物館・北上"
+    ],
+    "count": 2,
+    "rarity": 0.54
+   },
+   {
+    "title": "野菜や正月用品求め 南砺福野「歳の大市」｜地域｜富山のニュース｜富山新聞",
+    "source": "北國新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5kOThnR2R2aVFWRk5aSmhISl9uQWh3VGFKakE3R3V6c21SLV9Mdk5OeFFWdVNMQ3Npcm1PYzNJcy1uY0g1c1FsbjRwZUxWRTJhYnBfZWt2SQ?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [
+     "野菜や正月用品求め 南砺福野「歳の大市」"
+    ],
+    "count": 2,
+    "rarity": 0.32
+   },
+   {
     "title": "規格外農産物に販路 農家と福島の飲食店など連携 市観光コンベンション協会のサイト通じ注文、提供",
     "source": "47NEWS",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uZnBjcWNESzZTMkRyaHJxc3ZFN3UtXzJLOVRQVnUyN2RaRGFoY2M4Wk1SQktwVFQ4alZEQXUyMlN3aHNGeHpLSW9HTQ?oc=5",
@@ -121,6 +144,17 @@
     ],
     "count": 2,
     "rarity": 0.19
+   },
+   {
+    "title": "年末食品試買調査 小樽消費者協会",
+    "source": "小樽ジャーナル",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ejlBSWI2SExBZkxtVkx5TjJuZlR5VE9EVklCYUhnQktGdGt6ZjNyMVJHalk1QXpES0VadU9GcTZzZ1EzWS1JNE9mRUd3bURZVFh6WXotWUVOdTlCSHFV?oc=5",
+    "published": "2026-12-28T19:58+09:00",
+    "also": [
+     "正月食品3品目値上がり 小樽消費者協会が調査"
+    ],
+    "count": 2,
+    "rarity": 0.36
    },
    {
     "title": "韓国・ファッションから食品まで相次ぎ化粧品市場に参入…Kビューティーブームが業種の垣根を崩す（KOREA WAVE）",
@@ -134,16 +168,15 @@
     "rarity": 0.13
    },
    {
-    "title": "都内スーパーで初売り準備 自宅向け商品拡充、食料品など詰めた「福カート」も",
+    "title": "都内スーパーで初売り準備 自宅向け商品拡充、食料品など詰めた「福カート」も（写真・画像 1/4）",
     "source": "産経ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRmlTMzk0LWV4RUVZVHM1WEZQenBxaW02cjR5NFllSGxSY2FqZ25xMmhNeDNtU2xEbG1rR2Z2dkFsZzZPVDVGcnl1NmZURDlGa1JRRkpOS1BvcGFUb1FwYURLQXZITGpNa3NXR1R4ZFdPbTEtSlNGUFdtVDFqRHh4Ul8xYkFXS1QxU2tldA?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORVRBbkFSUDFUb1RCMzV6SlRhaGtqWXBYWENsdHNvdmFmR0FTWllrbjVyallZVjJSXzJHZzdDbmZWUkNlWHk1VFFGYkxQOTlHaTFrRUpIQVJiNXVXaTRQRmpiTWpIbnJVYlVrMXp5S3AxZFBKTFJWbkNWcUdGamN3d2ZYSDROZ290YXpSWWNYX25URnNWU2ZRVm1XRzZnOUV0OWc?oc=5",
     "published": "2026-12-28T17:54+09:00",
     "also": [
-     "都内スーパーで初売り準備 自宅向け商品拡充、食料品など詰めた「福カート」も（写真・画像 1/4）",
-     "都内スーパーで初売り準備 自宅向け商品拡充、食料品など詰めた「福カート」も (産経新聞)"
+     "都内スーパーで初売り準備 自宅向け商品拡充、食料品など詰めた「福カート」も（産経新聞）"
     ],
     "count": 2,
-    "rarity": 0.19
+    "rarity": 0.18
    },
    {
     "title": "【正月食材】ゴボウ・レンコン「水にさらしすぎ」は損だった！栄養を逃さない下処理と皮のむき方、腸活の選び方を栄養士が解説",
@@ -155,42 +188,18 @@
     ],
     "count": 2,
     "rarity": 0.26
-   },
-   {
-    "title": "農産物直売所に伝統の仙台門松を設置＜宮城・丸森＞（ミヤギテレビ）",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGpXNVVfQVJqRTJhYzM5aThyLTJNRlhRTlU5MUVUOU1yUVEyTzRScmtPZlpnRE1EbkV6ZEZrS0NJelV6TzIzUlF4WGxILXVzWk1HVGJqM2dMTXA5UnVjbGJvUlBNeEFqdzc1YkNQem9vR0xoUXRsMDV4UTRJZlhoY29NRm1PN0ZZVHNKY1dR?oc=5",
-    "published": "2026-12-28T17:12+09:00",
-    "also": [
-     "農産物直売所に伝統の仙台門松を設置＜宮城・丸森＞"
-    ],
-    "count": 2,
-    "rarity": 0.25
-   },
-   {
-    "title": "レンジで味が染みた「オニオンスープ」完成！ 農水省が紹介する“簡単レシピ”に「ありがたい」 (オトナンサー)",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUExsRDl5VUJPVHRtaktaV0Vuamx1a21wQXpfTXBFTmhjQVJRMUU3WFJrT191Ui1fYjlnRVdsaEFOZmtxazlYdEZ4Q3BDLXlZSXRPSTZfZk9ZOXdhUW94Q0JrbFZoQWNfWnlWU1Aza1AxU3VSd1J4ZEtXUklabnE1QlpmRW41OHNKTGdTc3dB?oc=5",
-    "published": "2026-12-28T16:15+09:00",
-    "also": [
-     "レンジで味が染みた「オニオンスープ」完成！ 農水省が紹介する“簡単レシピ”に「ありがたい」"
-    ],
-    "count": 2,
-    "rarity": 0.14
-   },
-   {
-    "title": "『AIが変える農業の未来』ソフィア・ウィリアムズ 著 読書会開催のお知らせ (2026年12月28日掲載)",
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80aTJMVjZ4MnlJWHVQMzlOQ0FIWmVHT0tvT1hSYjZLTXh2R3B5M3RqejJVcm9wYjA2c0k3RmZ4QjRFN1VkaFdwY1lDaldENThQRjJIQ2k0eXpibTRtaUNUY3RR?oc=5",
-    "published": "2026-12-28T15:00+09:00",
-    "also": [
-     "『AIが変える農業の未来』ソフィア・ウィリアムズ 著 読書会開催のお知らせ"
-    ],
-    "count": 2,
-    "rarity": 0.11
    }
   ],
   "rare": [
+   {
+    "title": "愛称は「桃きらり桑折」 ＪＡふくしま未来 親しまれる直売所に",
+    "source": "47NEWS",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwUTlKcWVBRjVOUEY5SGhNczhJZkZNUkJmcWpHamtLTnpKTG1wWWVpZXVfMmVrYlAwYlpnSjJNcWhkQVRwc3pJQmN1UQ?oc=5",
+    "published": "2026-12-29T05:17+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.5
+   },
    {
     "title": "年末年始、伊達野菜重宝 観光物産館にぎわう",
     "source": "47NEWS",
@@ -273,6 +282,15 @@
     "rarity": 0.52
    },
    {
+    "title": "農業振興に貢献 若手３人に「矢野賞」 岡山・尾田さん、高梁・上森さん、津山・田辺さん",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjeENTSDVPOXU2SzJkajI5RnhBZmZhVWxzQTBQeTdRNWNIeWZwR3FEZnR2YTBlMkI1RVhBV3VpdmgtY1hZNDZaR0JkMXgwVVoxMUEyZnVESnFpaWhYX3BnVHhtWW5kdw?oc=5",
+    "published": "2026-12-28T13:13+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.5
+   },
+   {
     "title": "せっせと働く“ナキウサギ” 然別湖でひと足はやい冬支度 食料たくわえ…もうすぐ雪の下へ 北海道",
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xckNYNzB5LV9Vcll5NEcyUkJtdEVZZGU1THB4dWVwVGpveDllVm53bWhwNzRUbjY5TVFrTjZjR2lrV08yV3dueEI1T1JCaThQU3ZwWXJra29BOE5uQ19EaWktaEpZTGh5UGk5Y0RIaHBmTWg4ZWhQQXY5QThJQUE?oc=5",
@@ -302,32 +320,122 @@
    {
     "title": "”多銘柄戦略”楽しみ探求 ＪＡみなみ信州組合長 中村彰氏【未来視座 ＪＡトップインタビュー】",
     "source": "JAcom 農業協同組合新聞",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45aXYyQ3N4Qy1rUlB5RVdNcTI1bjFaSG82TFZ5dUlpTV9VeDVXZ1lvdkdqY0dFRXBzLTdkLWdBVzdOVDNrQ3VGYUR1LVlfTEQya1dIRTVtZjFLdDJpanhhYXVlQU9jTWR5V1dJRUV3?oc=5",
-    "published": "2026-12-28T10:57+09:00",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE83aDFqX3cxUzZOUlI4a0JpRGRhckJ3UzZBOFpXT1RCZ3dlTndvOW1MX1laV2xiT3hRbjNTU08tTWNIZ09nMUY5Q3JlOEZWUGFvUjNoa0l1TEZSSnM0Rm55XzNzV3o?oc=5",
+    "published": "2026-12-28T10:02+09:00",
     "also": [],
     "count": 1,
     "rarity": 0.46
-   },
-   {
-    "title": "切り身、煮こごりで食卓へ 上越伝統・サメの競り市 一印上越魚市場（上越市木田３）",
-    "source": "au Webポータル",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VekF4Y1hXWDBfdnkzX0tSWFBxOWowaFRUZDUxY05fRXdyMU9VYjlXX1lQUC14VWFlSVZ1OEMzbWtrWEI1cDhMVHZGMTJ5MHRnX09BRE1HanBKTHpTTlJwX0IzbmJsdDRNQVhvQ1V3?oc=5",
-    "published": "2026-12-28T05:35+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.55
-   },
-   {
-    "title": "“軽トラ女子”三田悠貴「四日市トンテキ」で独特すぎる食リポ「ハブハブ…」",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JTnRjd1o1MGdnTERENDNRNkhVSnRfT3o1NHFDUHFBSjV6UHU5R3hkNHNDdUZ2SVlwQUxfME1TUlRCeFFQcWs4Z29sWmRtUzc4el9BTlU3NTMwZmsxMUIzUEhUM1lZN1BjSEdJ?oc=5",
-    "published": "2026-12-28T04:56+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.48
    }
   ],
   "rest": [
+   {
+    "title": "食品安全のための新たな組織構造",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2V1hoSi1Rb0VIaTJLdG1oT0d6NzNUeGpmckpIRnNyRmV1dVgwVTRqZ09yS2pfQzVIaXExTEtLaGVWd096RnFnaUNMdXVSX0tQMWxod0IwUGxsOXVldlZYUTdYVWxveEZnV3JUMWdPSUw3d3c?oc=5",
+    "published": "2026-12-29T05:16+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.07
+   },
+   {
+    "title": "飼料用米生産を重視へ ＪＡえちご上越、来年産米で ２５、２６年産在庫膨らみ",
+    "source": "上越タイムス社",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE93QkFpTDNJQVJ3SmF1YVpObDE2cmFCbjVaWHVUaTF2YUJnMHFQOWdJVzA5THJRNWptVkNFX2FNNnY3Y3dPM1l1OWl3?oc=5",
+    "published": "2026-12-29T05:05+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.16
+   },
+   {
+    "title": "青果年末相場 軒並み上げ 天候不順響く ハクサイ４割高",
+    "source": "日本農業新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81S291Unp0OHJJYk14SWtydUhMbHh4anZYaVhEaHJVWFZ4aFlDUnR2RGdGTXFvZUtWUmJKeGR4ZVFUdDZRdVhnbms1a0xPQ25Bd2hUTUxRdw?oc=5",
+    "published": "2026-12-29T05:02+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.3
+   },
+   {
+    "title": "農地集約加速へ推進室 農水省 「地域計画」策定、見直しを支援",
+    "source": "日本農業新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VdkFwX01GLTdWR2FxeXk5V0Z5YXR0WVZHRXM4Qms2emMtTkM2NnBkdWZJT1pLREhRcUx0R3FKQjBrZE9WMkU5SjR1T0JZVWh1enNWMjlScw?oc=5",
+    "published": "2026-12-29T05:02+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.25
+   },
+   {
+    "title": "年末回顧（上） 進むＡＩ活用 農業の課題解決 病害虫診断アプリや自動栽培 自社評価を診断 正しい情報をネット上に反映 組織の垣根を超え 生成ＡＩ技術学ぶ 地域で人材育成",
+    "source": "中部経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LVDN6QkZLWjhkRWt5X1cxTG5FSnN5LUFjZDVURWE2M0N3NUhPS2Yzb2wtRm43akV5Y2VVYnBvVHdqUnVHSUVMVU5NR1VLc3lVY1VaY3B5blJZczFuTnlIMzRQU2VYMDRsS2Fva2ZsTHRVelE?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.32
+   },
+   {
+    "title": "日本の園芸歴史と今を知る 東京農業大の博物館 来年３月まで企画展",
+    "source": "岐阜新聞デジタル",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wNzJ0clNfQWZJY3FvQ1g4NHRfZ3BUeE1TR3VtS0wzNkROSjhCTHVSLTN5SUNscmstVHJ3OVpfaHJWalRMSno0REh0cUJSUHROZzN5dHp3?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.17
+   },
+   {
+    "title": "倉吉で降雪の影響農業用ハウス倒壊 琴浦ではネギの葉折れも",
+    "source": "www.nnn.co.jp",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjTVZ2WkJEYnRvdldXTGFYbnAtQlFFMG5Gc05Bcmlpa0lQMFZYem1iS0dpZGs1MXQxTGZmWjNkSDJYNWdXWmQ3NEltNGNFSGVL?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.27
+   },
+   {
+    "title": "丸亀製麺、値上げ疲れに効く「店内の1杯」 食品減税対策で先手",
+    "source": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WYURLUXdqUVBveVVBS0cyRFJtNjZDRVNJLUpvc3NqcVY5akVLOGlqTFRqVHpBcG43V0VRQzY0b2d6X3pobjR3bzdQUHFtZXdoWmVnaklleExsLXJZN1hiYl9nV0RVeGJwUzN5cQ?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.24
+   },
+   {
+    "title": "【年末年始支援情報】「まずは年を越したい」生活保護ためらう60代も…都庁前の無料食品配布会に長蛇の列",
+    "source": "東京新聞",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IRUwxOVpRcHFMM2lzYTRNbGM3bldvcDJBU2JTa2hYMDdUenVWYTFKOS05RG1feThqa3hyek9VRGE0Qnc4aS1IMDNNbU44S281Y2tz?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.34
+   },
+   {
+    "title": "安城市内で商業施設計画相次ぐ 27年、新明町に食品スーパー 28年は「ヨーカドー跡地」にも",
+    "source": "www.chukei-news.co.jp",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40cFZTREFWemJ1NzRCYldxNTdCenh2RndzbkdwNmpUODdWWlV4VUhtdWllbVpJZ3pYNjNMNEZxaTZicnd3OFZrdG96Y2pHdXhqUGxwZXBOMHBrYmY5VFY4MkFWQ0tjVXlYMXFkX2dlRmRGdWc?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.18
+   },
+   {
+    "title": "「内臓脂肪」を落とす2つの基本！減らす食べ物と皮下脂肪との違い (2026年12月28日掲載)",
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VLXlaOURKWjlWRnYwRTI1d2NBS2NHV0x3LUlPdUZzR1VfUkt5MFYwUFQ4di1HZ1FraWNvdUF2WVd5cDFVN3JqRVR4bWhtaFBiUHpsLWJsa0ZBM2VnYXc?oc=5",
+    "published": "2026-12-29T04:37+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.21
+   },
+   {
+    "title": "年末年始の食卓に！さっぱりおいしい「柚子香る」副菜レシピ3選",
+    "source": "千葉テレビ放送株式会社",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE93MWdsenRhUV9uVmxCc1lnQVVSY2E2VFBxSWZLT2tQMWN4cHdBamZ5WDluYkhyT0ZxU2tHTUF5ckQ2TmU5bTZxRUtfaWx0QjhHbUpFTDRsa0tGTER0VGln?oc=5",
+    "published": "2026-12-29T04:27+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.15
+   },
    {
     "title": "ドンタップ省ヴィンロン：高潮により堤防が決壊し、農業生産に被害が出ている。",
     "source": "Vietnam.vn",
@@ -363,15 +471,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.02
-   },
-   {
-    "title": "＜画像3 / 12＞食品街が大充実！千葉駅ビル「ペリエ千葉」グランドオープン",
-    "source": "ウォーカープラス",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IOWVxZm1BSVlkOXNQY2lZTmxtQW5yVUFVV2ZXVnFkSDRLN2k3eko3dEZHYm9HSkRZZFN0ZW5YVkNzOTVRdGVVQnNHcWNrcHN3UGROLUcyQlJfSDNTRC0yNUZzSS16S3lrUWc?oc=5",
-    "published": "2026-12-29T01:57+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.23
    },
    {
     "title": "ライフのビオラル事業が第56回食品産業技術功労賞を受賞",
@@ -428,6 +527,15 @@
     "rarity": 0.1
    },
    {
+    "title": "神戸市垂水区に食品ロス削減ロッカー「Wakeatte」が設置",
+    "source": "au Webポータル",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wakZUdGVzaVRkRDRKOWVra2ZlcHk3czZWZl9SU0M4RzJ6UGdPYlJDRTNPczdxZGtjVGwtcndBQ1lsTnpQN1RGNmVubWF5Q3ZybGt4NG1pdVp4T3RRdmw5SnBiMmJpLUVsb2NpN0Nn?oc=5",
+    "published": "2026-12-29T00:51+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.19
+   },
+   {
     "title": "江原道、ベーシックインカム・若者雇用を農村の生活安定・人口流入の新動力に",
     "source": "조선일보",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTmMwUVFpUWZlR3VDdndjOFpsYUVURkNkR2tTVm5SOFhZb0xtaWo5bHBiYnJ0M0ticVVTcTF1Uklkd1E2QnMzck5TQ3ZOVHFLSlJiZXZ6WmVHT1RhdmNwUi1reFZOT1dVMC1GNkZ6NkFYQzZRU083T2lqbDZzVUhrbVZUMkUxZldqRUlIRnln?oc=5",
@@ -462,6 +570,15 @@
     "also": [],
     "count": 1,
     "rarity": 0.21
+   },
+   {
+    "title": "しゃぶしゃぶ温野菜、10日間限定で食べ放題が「831円」オフに プレゼント企画も同時開催",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54MEN4MmZsZlhvV3A5cFNGNC13TFZvOGJGaUhWYi1KVC1KQUt5a1N2U1RGdlJxZUFBQ2FSOHU3ZU5vMW8tdExtRU1JVWRVY1ZlZ0duNHZCdEg3T01vZGxUdjQycHVEc1NxcTFlU3E1cw?oc=5",
+    "published": "2026-12-29T00:01+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.05
    },
    {
     "title": "県などに資材・飼料価格の高騰対策など求める・・・ＪＡ熊本中央会など｜くま経 フォトレポート",
@@ -500,13 +617,22 @@
     "rarity": 0.15
    },
    {
-    "title": "「内臓脂肪」を落とす2つの基本！減らす食べ物と皮下脂肪との違い (2026年12月28日掲載)",
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5VLXlaOURKWjlWRnYwRTI1d2NBS2NHV0x3LUlPdUZzR1VfUkt5MFYwUFQ4di1HZ1FraWNvdUF2WVd5cDFVN3JqRVR4bWhtaFBiUHpsLWJsa0ZBM2VnYXc?oc=5",
-    "published": "2026-12-28T23:37+09:00",
+    "title": "＜最新＞年末年始の青果取引、品薄広がる 秋の天候不順響く",
+    "source": "日本農業新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qLXV5NS1LVUtQUUNmRFF1OHBrYWFnV2pHbzNaemMwOExpeng1cDdrLTdMTjhkcTdQUnhBOGdDQXM1Z21mQndrX1kteXZIZzZEQ0lIQ3BqUQ?oc=5",
+    "published": "2026-12-28T23:11+09:00",
     "also": [],
     "count": 1,
-    "rarity": 0.21
+    "rarity": 0.2
+   },
+   {
+    "title": "＜最新＞産地交付金、国が目標区分設定 コスト減や収量、品質向上 達成度合を配分に反映",
+    "source": "日本農業新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53eGhkYnBEQm1LOS1nRzJlaFRmd3ZoRlpkMG5BRXRUUV9rN2wzWHlOdEkxOEN3TkxreUUzRHkxNHBicHpadTRPM2ZfOWdpNUd5NVJGRU9rUQ?oc=5",
+    "published": "2026-12-28T23:11+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.32
    },
    {
     "title": "青年就農夫婦、定着支援金をそれぞれ月110万ウォン受給へ",
@@ -635,6 +761,15 @@
     "rarity": 0.24
    },
    {
+    "title": "「職業体験 EXPO 2026」に出展 使用済み食品トレーが再び食品トレーに生まれ変わる リサイクルの仕組みを学ぶ体験を",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mOW1pRUVZd3g4TENDREsxaDVjcHR1U081OTBWODNJTGVvTThKMHRBRHBnNjRSc3RuTVdrZzluOVRZUTJEYVVsWlM3ZUFvUUw5UHBwSmgyYndSV2J4bWE3RjBSdTJEbnM?oc=5",
+    "published": "2026-12-28T20:29+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.08
+   },
+   {
     "title": "トルコ食文化（2）住友商事トルコに見る輸入食品ビジネスの可能性 | 地域・分析レポート - 海外ビジネス情報",
     "source": "ジェトロ（日本貿易振興機構）",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeXoxck10SVY1bzdLU0ZkaFMwRWFHMGQ4Wl9JR2lUQVRVVklZQXNoZkJ3R0FMRUhjRVRBVXRRa2l5RHVpTjFvcTZxelVLTV9Ta2pWZ3hqR09QTXZaYmRsS1RVdGF3RGdLZ0JLcmdBWm9nS0hC?oc=5",
@@ -725,15 +860,6 @@
     "rarity": 0.17
    },
    {
-    "title": "年末食品試買調査 小樽消費者協会",
-    "source": "小樽ジャーナル",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE00ejlBSWI2SExBZkxtVkx5TjJuZlR5VE9EVklCYUhnQktGdGt6ZjNyMVJHalk1QXpES0VadU9GcTZzZ1EzWS1JNE9mRUd3bURZVFh6WXotWUVOdTlCSHFV?oc=5",
-    "published": "2026-12-28T19:58+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.36
-   },
-   {
     "title": "州農業開発運営委員会は、2026年までの活動概要を発表した。",
     "source": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmhBUzI0OUdIVWJiRUJpQ1NWa09QemFZbWpscXM0MUF3VEY0U3JnQk0wbFpxV2ZMRWRqUVZVMW5FVUhES2RJSEpNaEdvSFpvVXNqcmVfajJaeUpYTUVqejJ1RVB4Smk4bHJ3aFlFaXIzdjRWZExTZHhjZVJBZUpjVTZRVkpQVDF4Y0hIU1JmaW53akEyUVl3?oc=5",
@@ -750,15 +876,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.19
-   },
-   {
-    "title": "２４時間購入可能な食料品自販機 新庄村が買い物支援施策の実証実験、１８日まで",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3dXBRcmYwcXZwdWVJM0RTbGpKZlNHRkFpQzZEUWZpRXJYS2hVWEZGRlM2c04yMi16U0pQcW5mVDhnU3hOZGZYMHVHNlJ0YzhwUWt5dS1DekdoNzljOFBpcVJGMDZTNm8?oc=5",
-    "published": "2026-12-28T19:29+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.23
    },
    {
     "title": "画像9 / 13＞“ロイヤルホスト史上最高”と自負する待望のフェア復活！「Good JAPAN 夏のカレーフェア」を開催",
@@ -786,15 +903,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.31
-   },
-   {
-    "title": "イートアンド・西日本エリアの新たな生産拠点「九州工場」が竣工 ～主原料の産地・宮崎県都城市でサプライチェーンを強化～",
-    "source": "株式会社イートアンドホールディングス",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aN0VMSExHX1pPc3FBZXJBNjZJeV8zcTJkUURpX2xzeW1LYWRrMWpTdTVTcDZFQmp4ZXhMMHozcWw2ZENzdmVCWTQxQzFVRFZEd3FyNnRVdDdUZjlFVkpLOQ?oc=5",
-    "published": "2026-12-28T19:10+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.25
    },
    {
     "title": "神戸市中央区で農業を推す理由、動画で語りました｜安川ともひと【躍動の会】",
@@ -1132,6 +1240,17 @@
     "rarity": 0.33
    },
    {
+    "title": "農産物直売所に伝統の仙台門松を設置＜宮城・丸森＞（ミヤギテレビ）",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGpXNVVfQVJqRTJhYzM5aThyLTJNRlhRTlU5MUVUOU1yUVEyTzRScmtPZlpnRE1EbkV6ZEZrS0NJelV6TzIzUlF4WGxILXVzWk1HVGJqM2dMTXA5UnVjbGJvUlBNeEFqdzc1YkNQem9vR0xoUXRsMDV4UTRJZlhoY29NRm1PN0ZZVHNKY1dR?oc=5",
+    "published": "2026-12-28T17:12+09:00",
+    "also": [
+     "農産物直売所に伝統の仙台門松を設置＜宮城・丸森＞"
+    ],
+    "count": 2,
+    "rarity": 0.25
+   },
+   {
     "title": "おかずギュウギュウで豪華すぎ！ほっともっとの“盛りだくさん弁当”ごはん大盛り無料がうれしい！「めっっっちゃ美味しかった」「最高すぎ」《実食レビュー》 | 今日のリーマンめし!!",
     "source": "ダイヤモンド・オンライン",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wUE5zZUJXQ2dmcS1wOTZES2owTkl5b1o4TlFONm4yQ0JEWTZQcTJqTFZCNElFandpcnN6MnRHVGdpalZwNGNLVFQwMzc?oc=5",
@@ -1139,24 +1258,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.21
-   },
-   {
-    "title": "＜最新＞年末年始の青果取引、品薄広がる 秋の天候不順響く",
-    "source": "日本農業新聞",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qLXV5NS1LVUtQUUNmRFF1OHBrYWFnV2pHbzNaemMwOExpeng1cDdrLTdMTjhkcTdQUnhBOGdDQXM1Z21mQndrX1kteXZIZzZEQ0lIQ3BqUQ?oc=5",
-    "published": "2026-12-28T17:00+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.2
-   },
-   {
-    "title": "＜最新＞産地交付金、国が目標区分設定 コスト減や収量、品質向上 達成度合を配分に反映",
-    "source": "日本農業新聞",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53eGhkYnBEQm1LOS1nRzJlaFRmd3ZoRlpkMG5BRXRUUV9rN2wzWHlOdEkxOEN3TkxreUUzRHkxNHBicHpadTRPM2ZfOWdpNUd5NVJGRU9rUQ?oc=5",
-    "published": "2026-12-28T17:00+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.32
    },
    {
     "title": "カップスター×星のカービィ初コラボ！／サンヨー食品",
@@ -1184,15 +1285,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.18
-   },
-   {
-    "title": "地元農家の新鮮な食材が集まる「わくわく広場」で食卓を彩ろう！",
-    "source": "ウォーカープラス",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMFFIWUpxTGsyenBwNXhMM2lPN0R2VTVadG90OTZNaXRaZnN1YUNWY2JzN3Q4SHVHenlfRzR6VHYyZDNiSEl6TDd2ck41WWM2TFdpT2xn0gFbQVVfeXFMTTJmR0Y0Um5tYmp0c0VYeXA0UUJLVXVlY2Z3bWI1eHVEZFVuM3ZsU3Ric2dxSElpQl9MaGk5TnJTTzdmNC1wYUo5Z1MyTGd1MlZYZkpLbFFwSHg2VQ?oc=5",
-    "published": "2026-12-28T16:56+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.12
    },
    {
     "title": "ピザハット「年末年始セット」3種を販売、最大4,040円引きで2027年1月11日まで（食品産業新聞社ニュースWEB）",
@@ -1242,6 +1334,15 @@
     "rarity": 0.36
    },
    {
+    "title": "伝統に挑戦、新味を考案 金沢市や能美市で郷土の食作り",
+    "source": "中日新聞Web",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QSzk5ZG5Eam80N2VzSkZmTXFJdXp4YlhMQWpZWWZMdXJ3Rmk2Wk9MaHJnY0xzUU84S29UYk4zZnBRUFVQaVBxNUQzRTYxWEVUUlVBd1VMY0tJdXFuaHFHZlRtYXZxdFdy?oc=5",
+    "published": "2026-12-28T16:42+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.39
+   },
+   {
     "title": "首相はメコン・ランカン地域における高品質農業サプライチェーン構想を提案した。",
     "source": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDEtdGpEcDNJLWk2Z09XbzN6dkJDZUhqWms4QTVveG1hUU1PMDNiWV9CcGpxRU96NXEzRkpJT255aEluanhzSklvaThQOHpZc2VzUExiRUNhSE93bGQ3N0pRVDBCcGszajJ3V21XWTBObTNRNnhXUW5HMEVVMWg0U2JWcTJIY2llbndHb2NjV0p3c2RTWE95OWtzbXp1SXVWdUY0bjZXWWZJWkt4UzFj?oc=5",
@@ -1276,6 +1377,17 @@
     "also": [],
     "count": 1,
     "rarity": 0.25
+   },
+   {
+    "title": "レンジで味が染みた「オニオンスープ」完成！ 農水省が紹介する“簡単レシピ”に「ありがたい」 (オトナンサー)",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUExsRDl5VUJPVHRtaktaV0Vuamx1a21wQXpfTXBFTmhjQVJRMUU3WFJrT191Ui1fYjlnRVdsaEFOZmtxazlYdEZ4Q3BDLXlZSXRPSTZfZk9ZOXdhUW94Q0JrbFZoQWNfWnlWU1Aza1AxU3VSd1J4ZEtXUklabnE1QlpmRW41OHNKTGdTc3dB?oc=5",
+    "published": "2026-12-28T16:15+09:00",
+    "also": [
+     "レンジで味が染みた「オニオンスープ」完成！ 農水省が紹介する“簡単レシピ”に「ありがたい」"
+    ],
+    "count": 2,
+    "rarity": 0.14
    },
    {
     "title": "美咲町が「スマート放牧」実証実験 和牛飼育に情報通信技術活用、新たな営農モデル確立へ",
@@ -1374,7 +1486,9 @@
     "source": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbTZaNlZydVhxWWRRRENGQ0xZbmpCMmdVTm43UEpoU0x5VWZRbm5fOXhjVFhXSENkLXVGVi1pX010M3lCNjdWRlJIR2JfVFNTY2xZQnhTQnpVcF92RFZUYTFBcnZVZ2ptWTBOclRJR1dDd2U4Tnp0WGJPRFFFUmtQUjNMeHlDS0JscDVjY0RKWGRUMUVLOHQteFFjUzk?oc=5",
     "published": "2026-12-28T15:49+09:00",
-    "also": [],
+    "also": [
+     "地域農産物の生産を結びつけ、その価値を高める。"
+    ],
     "count": 1,
     "rarity": 0.03
    },
@@ -1469,6 +1583,17 @@
     "rarity": 0.3
    },
    {
+    "title": "『AIが変える農業の未来』ソフィア・ウィリアムズ 著 読書会開催のお知らせ (2026年12月28日掲載)",
+    "source": "ライブドアニュース",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80aTJMVjZ4MnlJWHVQMzlOQ0FIWmVHT0tvT1hSYjZLTXh2R3B5M3RqejJVcm9wYjA2c0k3RmZ4QjRFN1VkaFdwY1lDaldENThQRjJIQ2k0eXpibTRtaUNUY3RR?oc=5",
+    "published": "2026-12-28T15:00+09:00",
+    "also": [
+     "『AIが変える農業の未来』ソフィア・ウィリアムズ 著 読書会開催のお知らせ"
+    ],
+    "count": 2,
+    "rarity": 0.11
+   },
+   {
     "title": "プレスリリース：今ブームの冷凍食材をオフィスでも！オフィス向け“置き野菜”サービス「OFFICE DE YASAI」が、無添加/国産にこだわった“置き惣菜”「オフィスでごはん」を提供開始（PR TIMES）",
     "source": "毎日新聞",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1ZV9yLXJHS2NmcGgtdFkwTS05REZva01zSTF4cFZFY2wtVDRNdWpFNWQ2TDNkTGtfS2MzZmV4S1I0N3JvSzd4NUlxLUdiRXF6YTh4NWRhNmd0My1YNG02NDY5VDVUTlVr?oc=5",
@@ -1523,6 +1648,15 @@
     "rarity": 0.14
    },
    {
+    "title": "農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催",
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iTEU1TEhVTFU3SWlaaXZUa3ZnT0N3TUZ3bDE1U0ZKc2FLQzh5YzhvRjZqdThGRDNTanl5dXA3SGJRRnRvMm1LMXVWc2s4MjdwRGh2NDVmdmMzcWFvUnY3SGZVUXNWb0xURlJubjRMTkZTNkg3dk82N1M1WQ?oc=5",
+    "published": "2026-12-28T14:30+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.18
+   },
+   {
     "title": "玉ねぎが今お買い得 農水省が教える、レンジだけで10分以内のまるごとオニオンスープ",
     "source": "オリコンニュース",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ec0VZbDJCUzZyN2FnemFQSmJOcUp3aG9lYktRV3BiT1dsOU4wcElucXQ5Ry1zSV9GaklSRUUyY0N0QmVmbG9qLU1vX3NfOHlQU3B0b1ZB?oc=5",
@@ -1533,6 +1667,15 @@
     ],
     "count": 2,
     "rarity": 0.13
+   },
+   {
+    "title": "サザンタワーダイニング、東京産食材の特別フェアを2027年1月から開催",
+    "source": "Dellows News",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE54ZkRWTVdTdFVEcHk0MjFyTnNlTzFLb1U1eG1veEQ2Sml0QTNhSkl5dm84OVJJblNrMlVpSEJWakRacVBWbHVF?oc=5",
+    "published": "2026-12-28T14:20+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.12
    },
    {
     "title": "製菓用チョコレート30種類以上を食べ比べ！富澤商店が「TOMIZAWA CHOCOLATE COLLECTION」を2月2日に開催",
@@ -1661,6 +1804,15 @@
     "rarity": 0.19
    },
    {
+    "title": "【日本市況】株式は小幅下落、日米選挙近づき方向感欠く－円伸び悩み フォトギャラリー | TBS CROSS DIG with Bloomberg",
+    "source": "TBS NEWS DIG",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNb3ViLVptUUJwWG9wSlZESVhPMF9XMXVrV0NibjVaYUMyejZJMFdYTDlKbFo0d3Q3OThGYjd4Qk4yd0E3SjB2ZDZ3UVoxM2x2N1V3QWdiUktjTTk4YXJCUy1aTHE0Vy1USy1DUVVaaUFFcGlrWjdyekZpRU1OemRybFN4QVNuWmM?oc=5",
+    "published": "2026-12-28T13:45+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.22
+   },
+   {
     "title": "高知の食を世界へ！新たな商品や事業を生み出す研究拠点「高知美食学ラボ」オープン 専門家と連携し“食”の可能性広げる",
     "source": "ｄメニューニュース",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WbnE5SW9MMXBfSEM5TjJlTXNWMVNpRXFMRXpfSkJYb3M2SnJua1lEQ2hZNEllbXg2ZGpBc3laM3U2Q0hMM1A1LVhyR0pOX2RTeXJHMGo0OEV4QllXV20wNGN4LXVjcFdxLWZMWQ?oc=5",
@@ -1726,15 +1878,6 @@
     "rarity": 0.06
    },
    {
-    "title": "年末年始「旅行や帰省の予定なし」61％ 予算は物価高で5万円突破 実家への帰省は3年ぶり増 インテージ調べ（食品新聞）",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oY09rWXoxNmRKRlNWVlpZRmc4TDFZOWc0NXl0RldvaEtneW9mYkkzSWU4SktXcUUwV0ROaXVFODlVdTg1UzRyNWxuNnFPclNHYUtoUTZEQnZfMFc0Z2RvY0JZM0prS05BT0lKLW94ZE1CZXVETmQwQU9NRnhkUE0?oc=5",
-    "published": "2026-12-28T13:04+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.24
-   },
-   {
     "title": "古来種野菜の料理教室、2027年1月に吉祥寺で3回開催",
     "source": "Dellows News",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tT1RQdDRSRkllNWRMbU9XYmVwN0xjVVhzQ0ZiRmZCVV96dzhFTmxrV2ZpNFhGcVRVbXhxZk9kM3M3bXllQnpn?oc=5",
@@ -1755,16 +1898,16 @@
     "rarity": 0.31
    },
    {
-    "title": "【画像】個性豊かな古来種野菜を使った『毎日の野菜料理教室』開催 1月は長野県産の綿内蓮根、常盤ごぼうなどの野菜をテーマに 3/20",
+    "title": "【画像】個性豊かな古来種野菜を使った『毎日の野菜料理教室』開催 1月は長野県産の綿内蓮根、常盤ごぼうなどの野菜をテーマに 1/20 - ライブドアニュース",
     "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LQk9LbEhtRWZwOWFHTWVTRWtNSmFoSlhjZV91b3VYdjRhN3o0bDVnSkxqNS1tcEpYMGNxbTYxUExKa0VybHAxTGhFR3JERks0MXFSZWRtaFlqMENwaVp1THoxOHVlX3BLZ0JhOEdyMm9SWTlkOHp3?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BN01mRkctYWRTOWh2TUNoU2YtZmdGWVlvUGwtdUNNZzBVSmpVM2hKb1pweVRwUGhVQWNGRFFfTFJrMElHaWo4UUVsd0tEMWNYTUY1RGNRVXZ5TjQzZjdmRUNSUWQycGpWSjZsb2k4cVVkWFlCOThB?oc=5",
     "published": "2026-12-28T13:00+09:00",
     "also": [
      "個性豊かな古来種野菜を使った『毎日の野菜料理教室』開催 1月は長野県産の綿内蓮根、常盤ごぼうなどの野菜をテーマに",
      "個性豊かな古来種野菜を使った『毎日の野菜料理教室』開催 1月は長野県産の綿内蓮根、常盤ごぼうなどの野菜をテーマに - 写真・画像(1/1)"
     ],
     "count": 2,
-    "rarity": 0.31
+    "rarity": 0.28
    },
    {
     "title": "ビンタインドン省の農家は、生産と経営の両面で卓越性を目指して競い合っている。",
@@ -1783,6 +1926,15 @@
     "also": [],
     "count": 1,
     "rarity": 0.09
+   },
+   {
+    "title": "養殖カキ大量死 早期原因究明を 自民議連山下氏ら 鈴木農相に要望",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RZ0IydWJtbnlzVDRBcldjenBESGNlMHZvMFNMcC1seTM1ZmFPVmgwZUJpaG1mZ3B2TVBHcDVwVUlwclBPUWJkbG92cURKRW8wQXc?oc=5",
+    "published": "2026-12-28T12:46+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.46
    },
    {
     "title": "11月の福井市消費者物価 生鮮食品除く指数＋2.3％",
@@ -1877,15 +2029,6 @@
     ],
     "count": 2,
     "rarity": 0.09
-   },
-   {
-    "title": "金沢の飲食企業・花組、初のM&Aで株式会社and PaBLoを完全子会社化",
-    "source": "ニコニコニュース",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14dVVXU0R6aXdFZTNGaVpEb3d6dGRlY2xIUVl1bTRWY1BWb295RkhKc29fVG1GMzl4dk82UEVlMXhtOE1KSDFJVllxUEVBSWRublhqOGFsa2JQY2ZQRjJ3OXZYVzZ6VjVFdjdoUVVXRG1SZU9kR3kxTGtXTQ?oc=5",
-    "published": "2026-12-28T12:00+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.31
    },
    {
     "title": "亀井組(鳴門市) イチゴ栽培にＡＩ活用 農業に参入、耕作放棄地を建設技術で再生",
@@ -1999,6 +2142,15 @@
     "rarity": 0.13
    },
    {
+    "title": "物価研究のエキスパートが解説 4月に迫る「消費税1％」が招く、2年後「食品価格が約11％アップ」の衝撃",
+    "source": "新潮QUE",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tTm0tTlVvNjhFVE9ib0RBV2VnNi1lSzBnc0hDSmdNc3pyZWRQd2Fac24zZTNfVHBXMU1nWG5NV0xQWlhtUzVJUnczZl9fUHZn?oc=5",
+    "published": "2026-12-28T11:01+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.16
+   },
+   {
     "title": "「お金の切れ目が命の切れ目に」2027年は食料品減税でも50代夫婦“年16.7万円”負担増の試算…値上げと医療費改定の現実",
     "source": "Yahoo!ニュース",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1dW1yYUlDSkRaY0tPU3JUNmltYVB1MUJwQ0htUXZyN3Q4TXdxQkpndXBBOVJRVk5rVW1kTmtjSGlnOGRiS01lQ3ZSdC1RN3FsODI5MFJnNGdERTJUeDhJTmw2dHphRVdYM293a1ZlV280aWN5cjNFMzFwZ3Z0Njg?oc=5",
@@ -2028,17 +2180,6 @@
     "rarity": 0.14
    },
    {
-    "title": "【画像】農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催 1/6 - ライブドアニュース",
-    "source": "ライブドアニュース",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fdUFBZHRKMGc0dmkxWGVqVXRrUklwcTVBQXY5aGlibXF3RlkzelVyWHNWLU1WekN2TWkzeHctRENYMkFxQVdRa3F6VE9YQndhNEZQWEtsWmN6WWR0TlBRdU50VVJtUFQ5eExIa3hEQ21rVzlnY2pB?oc=5",
-    "published": "2026-12-28T11:00+09:00",
-    "also": [
-     "農業と再生可能エネルギーの両立へ、営農型太陽光発電の先行事例を有識者と視察。現場で学ぶフィールドツアーを開催"
-    ],
-    "count": 2,
-    "rarity": 0.17
-   },
-   {
     "title": "【日本市況】半導体株安で日経平均一時6万円割れ、円と債券もみ合い",
     "source": "TBS NEWS DIG",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZcnNBS1Rha3NZZHhHekNTOVB3aEQ3Nk5vT080RGlqZEF2c1hOM3dQLW5rMWE0QWVXNGtLMkI4Q0VibFFlcHdTblBKb1htcWNIX0kwYWNWSVR3a0p6ODVfTGVGZWlobUk?oc=5",
@@ -2053,6 +2194,7 @@
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ONkZyNjFIaWstQXl6T0RIWEg0X3A4UnpGZ001TXg1UEtaMU9kNTB3aTJSZXU0Ym9mNGVreEhSeFpSYlU4Z2lvNTZQWGg4bV9FZllCM3dOOUdYclVuNWFPdTB3?oc=5",
     "published": "2026-12-28T11:00+09:00",
     "also": [
+     "【画像】【都心5区 中小規模オフィス市況レポート 2026年12月号】都心5区の中小規模オフィス、同じビルで比べた募集賃料は1年2カ月で+3.2%― 平均坪単価の上昇（+9.1%）の約3分の2は″構成の変化″ 1/16",
      "都心5区 中小規模オフィス市況レポート"
     ],
     "count": 2,
@@ -2113,6 +2255,15 @@
     "rarity": 0.11
    },
    {
+    "title": "【独自】被災地熊本復興へ「九州応援割」 政府、中小企業や農業再建後押し",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jZjRaUWlTQjlEMmFvam94d1VnZU1kY3pJeXI5MzAtOWhCaFFGbU9RRG1mLWFuNmRaZWFuMVQyWTdKTkRobmN0Ulc5b3VsakM3ZVBfNFpkdERKVTlYYlp0aFZzOTFkYjBub2RjTkhyTjE2U0JLSFE?oc=5",
+    "published": "2026-12-28T10:50+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.32
+   },
+   {
     "title": "＜群馬＞2027年も農産物直売所が本気で仕掛ける 「上州・毎週お野菜イベント」開催！ 「なにこれ！うそでしょ！」1,800mlバケツで開催！ 大型冬野菜のバケツに積み放題...",
     "source": "アットプレス",
     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OOUlXMTQ3VzZGcGM2RGV4aW9xQk5veDlQanB6M2xsZ3RHQ294cXE1ZTVHUEFoRVowMUZfUFBzQmR2WDVGVHpfck03czBpdw?oc=5",
@@ -2162,17 +2313,6 @@
     "rarity": 0.26
    },
    {
-    "title": "ひととまちサポート、垂水駅近くの「マリンハウス」に 食品ロス削減ロッカー「Wakeatte」を設置 | CiPPo株式会社",
-    "source": "アットプレス",
-    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5iQ1Nhc3N3eW5zYlBlM05sLWNoalU3cFpkaE5vVjZnb3NCdTBFd3hVQmFwcU1nQnViSHFWMGFiZWlUc1pZX1B1V0JOVDQtUQ?oc=5",
-    "published": "2026-12-28T10:15+09:00",
-    "also": [
-     "神戸市垂水区に食品ロス削減ロッカー「Wakeatte」が設置"
-    ],
-    "count": 2,
-    "rarity": 0.2
-   },
-   {
     "title": "蒟蒻入り「プロテインマグケーキ」をリニューアル！高たんぱく・低脂質・高食物繊維を実現",
     "source": "PR TIMES",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QWHJZSHM5cEFOQVl4Q1ZGVDNxSEVBa3ZwQjBDRVlqZVkyWVMxUmpiYi1HRlJyckdGMnh0M1RvUXdKUXJfUF84SWFuR3Zob1hwSmFFMVV6ZlIwdUNtSl8yVnY2S2hXczRsbnhz?oc=5",
@@ -2207,15 +2347,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.16
-   },
-   {
-    "title": "【独自】被災地熊本復興へ「九州応援割」 政府、中小企業や農業再建後押し",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYS2QwX3N2MXN1Nk9wM0FoRVhsYTh2MDN0WHVRc2hKc0xvUHRUdFppampxZV8wbEsxdzdoa2E1am9vMFh4OWhiN2oyX2NMNG1WTU91SmxESjlra2Q4cjdwdjdGVUZ3VmViY1BkZWJOdw?oc=5",
-    "published": "2026-12-28T10:02+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.32
    },
    {
     "title": "ホップ生産に役立てて サッポロビール、県北農協（二戸）に寄付",
@@ -2441,6 +2572,24 @@
     "rarity": 0.1
    },
    {
+    "title": "農水省、国産「日本茶」保護登録 模倣品対策、産地限定せず",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4SUZFd284Tk1CclF3SjgtaEoxeEF5cldIUjJkU1Y2WDFGOXd0ZmJYYWZnYXlKcXdVNmcwOXNIb1RVVjRGQ1V3a1JHQWt5WkN3QllRWFo0WDZMcVpLTkp2WTRtU05BQkJKSkwweHBWMk1DT0U?oc=5",
+    "published": "2026-12-28T08:20+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.5
+   },
+   {
+    "title": "岡田義徳、わが子が育てた“立派な夏野菜”を公開「育ってますね」 夏風邪に効く雑学披露にファン「そんな効能あったんですね」「勉強になります」",
+    "source": "山陽新聞",
+    "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUTlNN1NnOWZNbGdkdUwxdzc0X1hSV2N3X0hKRm9UQUcycmFVRGlOT3loa2ZIRzhxd3EwY2ltZWhiVUlMNEhzNnItX0xzNllJTXRfX19XSHEzQ0lHVG5hOWVfVEx5VjhSeXNCemQ2VS1TbmJSU21fdV9OVm9ITHJKSzc2RTE3NTRPYnJGNDU2OUVUcXVTSVZTQzdSSXM3RTRlYkJ2cTNxU3QwWjZkVDFaNV9RcjZJMTBDcng2SXZBN2dxZ0VVa0hhdEdlS2dsUzR6aE9wMVZuckRWbXVtUk1oaVhhclFGWVVIRXBnblRRUUd4UmxWODRsY19FWXpGWGUzcWc3Sm81SjlfWU4wck5VTG1vaG1nZGdWY29kYXoxX0lNLXY4ZTVKOG44SE1QaXdSTUJ3XzlsWTcta3BZZE9Ca3dPYjZ5amlqLU83bDI2d3BWQWM3Qm1mbw?oc=5",
+    "published": "2026-12-28T08:15+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.38
+   },
+   {
     "title": "農地の土壌水分を可視化し、AIに相談できる営農支援アプリ「農地センス」提供開始",
     "source": "農業とITの未来メディア",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41SjlaS1NYNWJZRDZueDNUcEowOUxMbHZDQjQ2UEQtSUpDYVRnWlF6Y0hVWThSU1pjcEdpZk81R0h0eHowWjMxWDVyUQ?oc=5",
@@ -2583,6 +2732,15 @@
     "rarity": 0.17
    },
    {
+    "title": "＜画像5 / 20＞ネコ耳少女が食レポ！ナンジャタウンでハロウィン体験",
+    "source": "ウォーカープラス",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5GWFRyZnF6VlJ4SUZtTWZ5NFZOYXplR3RYbTFRMHROYUtsbjFVTDlTeXJNZG1aMG1DYVpCRTBzdUVvM2ZCUEt4TmFiZGRNVFR6N0dWV0V6SjZEckVqeDhpMXZFSzR0eF9GeFlMMzZobmZuZXNIZndENW93?oc=5",
+    "published": "2026-12-28T06:57+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.2
+   },
+   {
     "title": "杉浦太陽、自宅菜園の野菜がすくすく成長 “本格的”な栽培の様子に「立派な家庭菜園」「素晴らしい」の声",
     "source": "山陽新聞",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFMzX3NFeTlEdk5nYUVZbkJBMVZWcUhTTEhsVXR5U0xRT1NycDZrY0tlc3dJT2IybzR1MTU3eDNVRzl2V2dWX2doQW1MeDVrM2g1TEJ3MnN1blhrcHZsTEp6V3d4VjJQRVdlM3I4WDY2MVFPbjIwa2wtQjNOTjBKdU45NUQyQQ?oc=5",
@@ -2642,24 +2800,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.12
-   },
-   {
-    "title": "伝統に挑戦、新味を考案 金沢市や能美市で郷土の食作り",
-    "source": "中日新聞Web",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GVnhKenJmVUxUVFdOcE9xOE42MjIxRGMxQ3F5TWtKR3NrWlZJdm1NYXNhT1ZqRlNrSUdvajYtQ0stbzdhekxlSG1wOFEzQzlTLTJjTQ?oc=5",
-    "published": "2026-12-28T05:05+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.39
-   },
-   {
-    "title": "しゃぶしゃぶ温野菜、10日間限定で食べ放題が「831円」オフに プレゼント企画も同時開催",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE14MTU1a3owM19Dd2NhQTFTdTdDQUh3cktXUnIyX0ZVcXBEMV9TUjJCMTE4cmlOUkdSZlRTdHhUeXlRazlFN3VZQmR6eE5CYV8wTG9kYm1seHdwQTlyaEozY3RvdUo1Q1ZvZnZFS1JqdUJRQQ?oc=5",
-    "published": "2026-12-28T05:04+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.05
    }
   ]
  },
@@ -2677,7 +2817,7 @@
      "イオンネットスーパー 不正アクセスで注文できず 復旧めど立たず（テレビ朝日系（ANN））",
      "イオンのネットスーパーに不正アクセス（共同通信）"
     ],
-    "count": 22,
+    "count": 23,
     "rarity": 0.14
    },
    {
@@ -2769,6 +2909,15 @@
   ],
   "rare": [
    {
+    "title": "クスリのアオキ、自社ブランドビール好調 イオンＰＢ消えても｜経済｜石川のニュース",
+    "source": "北國新聞",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sRU9SOUROUWVVVjZvS2xCU3NWOU1NQk8ydXpiWkR6b0ZPMHZ4ekJwTEpDXzcyUGtvLU1BWFhONEdfS19pYWhDMlFNRkhJUTBWWkZVVm1lRQ?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.26
+   },
+   {
     "title": "【2027/1/1～1/3】日替わりでさまざまなステージを披露「イオン上磯店お正月イベント」（北斗市）",
     "source": "函館イベント情報局",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSdU5IYmVwZDNPc3Vaekk3MjdMN1A2SnRDdXRjTks1bzl1RVFFS1h5UDFEZWhJTXRBYlI3VVdvV2xrSGFSbWJ0MGZUTE9CaTVFT3NpRGFiNTVVUHAwZVE?oc=5",
@@ -2778,28 +2927,19 @@
     "rarity": 0.2
    },
    {
-    "title": "元日（元旦）に営業しているスーパー2027 イオンや西友は？年末年始の休みも一覧で確認",
-    "source": "coki",
-    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMEdrN3U3R1FwWFQ2elpCVVVDNFh6Zm1yY192cHVMMHllTEliV1NvclBhU3FRSC1Nc3IzR3Q0OXMwbmxRaHhWclBqUlF3ZTQ?oc=5",
-    "published": "2026-12-28T23:29+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.18
-   },
-   {
-    "title": "コロニー／群体 イオンシネマ北見(北見) の上映時間・上映スケジュール",
+    "title": "コロニー／群体 イオンシネマ日の出(日の出) の上映時間・上映スケジュール",
     "source": "MOVIE WALKER PRESS",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83MlRFc2U1cm9vdlpaTHhmTVRnS1g1bExjZmxMVElLZDFkSVlGVVpRR1FCNXZYcmxMWFV0cThqVGhxYzZ4ZVR6UHRYeHBzWHYtdVE2c3dsTnlES0ZkLXYzcjJB?oc=5",
-    "published": "2026-12-28T19:27+09:00",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tUXdQRG1YMUttZ2lFWEhra1pKWU5hLVlCYnhoV0R1cGduY2hMS25wZW9ZS2JMVWtHdW1ZVGlnNUlEX3FwcjFsS3hqMmZYSk1VN2lWRzgzLTh3TW9HaUNHRjhR?oc=5",
+    "published": "2026-12-28T21:27+09:00",
     "also": [
-     "コロニー／群体 イオンシネマ日の出(日の出) の上映時間・上映スケジュール",
-     "スパイダーマン：（ブランド・ニュー）ブランド・ニュー・デイ イオンシネマ港北ニュータウン(港北ニュータウン)の上映時間・上映スケジュール",
      "コロニー／群体 イオンシネマ銚子(銚子) の上映時間・上映スケジュール",
      "コロニー／群体 イオンシネマ大高(大高) の上映時間・上映スケジュール",
-     "コロニー／群体 イオンシネマ新利府(新利府) の上映時間・上映スケジュール"
+     "コロニー／群体 イオンシネマ新利府(新利府) の上映時間・上映スケジュール",
+     "コロニー／群体 イオンシネマ豊川(豊川) の上映時間・上映スケジュール",
+     "コロニー／群体 イオンシネマ戸畑(北九州) の上映時間・上映スケジュール"
     ],
     "count": 1,
-    "rarity": 0.23
+    "rarity": 0.22
    },
    {
     "title": "キャンドゥの毛糸を丸く編み、真ん中に糸を通してみると…… 大きなボタンのようなコースターに「可愛いですね！」「編んでみます！」 (LIMO)",
@@ -2912,6 +3052,24 @@
   ],
   "rest": [
    {
+    "title": "デジタル技術活用で早期に営業再開 衣服補正のコアトリエ イオンモール宇城被災で ＜2026年熊本地震＞【加速するDX くまもとの現場】",
+    "source": "熊本日日新聞社",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwWVBKS0xjMEI1OTVOSWs5QXZBczZxRFpZWklWRVhrTjk3UWt4bkRIOHVxenN5d0hSQWVXVmQ0dVFEREpsUW5UN0FaZ1NVTlE?oc=5",
+    "published": "2026-12-29T05:00+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.18
+   },
+   {
+    "title": "＜画像1 / 11＞タピオカチーズティ専門店も！イオンモールりんくう泉南がリニューアル",
+    "source": "ウォーカープラス",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5hc1hEeldhWklabWR5UGFmbmpRV1NObXhQMVlNdHQtQW9JZ3l1cU1QS2F5dHZTUnQxb01wdFVzNWZ2eTY0bzZEc2otQjZ0WTFkazhLcGdqV1VZZ2E3THpzNXhGQUlJQURUdWEyQWF3Yl9QNXl1Q0duYk9BMHg?oc=5",
+    "published": "2026-12-29T01:28+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.08
+   },
+   {
     "title": "イオン トップバリュ カロリー30％カット ごぼうサラダ",
     "source": "もぐナビ",
     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uZWY5V3R4LXVhbTA4UTlVeFMydkZ3V2ZpWlNuMTUxWkRtc2NmVGlUamcwMnpma2thaS1aX1FVMnNIYXY4ZHJBT29kaVlhdEU?oc=5",
@@ -2919,6 +3077,15 @@
     "also": [],
     "count": 1,
     "rarity": 0.12
+   },
+   {
+    "title": "元日（元旦）に営業しているスーパー2027 イオンや西友は？年末年始の休みも一覧で確認",
+    "source": "coki",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZMEdrN3U3R1FwWFQ2elpCVVVDNFh6Zm1yY192cHVMMHllTEliV1NvclBhU3FRSC1Nc3IzR3Q0OXMwbmxRaHhWclBqUlF3ZTQ?oc=5",
+    "published": "2026-12-28T23:29+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.18
    },
    {
     "title": "イオンモール・タインホアにタインホア特産品ブースがオープンしました。",
@@ -2946,6 +3113,15 @@
     "also": [],
     "count": 1,
     "rarity": 0.11
+   },
+   {
+    "title": "8月8日は「ゆるいるか」の主人公あおいるかの誕生日。みいるかさんと祝う「うみ色バースデー」がイオンモールむさし村山で開催",
+    "source": "ウォーカープラス",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBORjd1eWFoZDBpR1JMdjFRYllDQnBuUDVGcHRld01oYzJWaEVFaFU5OW04YmRHRGF0RUI3Y3hzRGJFSzliMFRfRnhFVVF0V2tid3diVVdB0gFbQVVfeXFMT1JPaGhBaHRZOHlxaHRnY1RzWXBFbHVvd2dpYm5MUU1RcXpydWs0SDVpd0diOF9jbDhzbmVrSmFkNDAzU3JCR2h2LVlBNFNDS215bmpZSjQ4ZDdQMA?oc=5",
+    "published": "2026-12-28T19:03+09:00",
+    "also": [],
+    "count": 1,
+    "rarity": 0.18
    },
    {
     "title": "イオン浜松西店に「ドムドムハンバーガー」復活 フルメニューを取りそろえ（みんなの経済新聞ネットワーク）",
@@ -3121,15 +3297,6 @@
     "rarity": 0.03
    },
    {
-    "title": "＜画像2 / 7＞ミニストップも参入！ハロハロ開発者が手掛けるこだわりPBスイーツ",
-    "source": "ウォーカープラス",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRMkZ0UzVQejlsTFowaXczQm5SUGRodG96WTMwOFpvZ2JlY01YdEVMdHBSbWFmUklNSjI2QnBYNGk0bDZYbXl5aE5YVWRBNTNJM0ptMlJhUXdVMXlzQ3FWbEJqN2NfZw?oc=5",
-    "published": "2026-12-28T11:51+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.17
-   },
-   {
     "title": "イオンファンタジー、児童福祉施設等13カ所でクリスマスイベント",
     "source": "Dellows News",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5LdjNEVERTRFdWanRBdFlFRWl4cWdsMWFmaVphNFdkb3pMUXE4TURBMlJ2ZHRZMUJwZGNvaGduMDhzbFV3aGVR?oc=5",
@@ -3157,24 +3324,6 @@
     "rarity": 0.18
    },
    {
-    "title": "ポケモンカード体験会実施 inイオンモールむさし村山 つむぐひろば",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWlVVQUZFMDBZZlVEN2lTRnRnaXFodV9yWmFsZVdBR2lVYzZ4b1dib2pQNlRTTWdtN2pfNmtncFNrVk1HMFJ0amxLaVRSMFoyRklLVHNhTUdjeEFNeG42dU9wVkhzQVl3c1dORFFzbVdNVVRRc0RjMF9LaWh6Smktd1VPOURzOEx3UHJMWFl3?oc=5",
-    "published": "2026-12-28T10:29+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.17
-   },
-   {
-    "title": "24時間テレビ イオングループ募金贈呈式 【愛媛・松山市】（南海放送）",
-    "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0MG5WU2hQb3V2bnBYZ2JNZHNlTF81aWJZZFpoY093NEx2MXo3bnJtS05QZENhREE4LTdpRExIb1A2MTR0dEs2ZWgwejdkNVdsUXNvT1RfREtxMnRmd01IYTVjWW9YZm5hUUVKQk0yTUtpLTFYZnJLbHlRYURZQVU?oc=5",
-    "published": "2026-12-28T10:10+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.11
-   },
-   {
     "title": "イオンで「超！初売り」が1月1日～3日に開催！恒例の「福カート」に日用品の「福カゴ」も新登場",
     "source": "明石じゃーなる",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VU0dkZ3NLazdGRTVnVjZDeVM3UEJxb2hBS2pxTzh1RDJkaWk4V0lfdkwzb0ZjMTVhcW9qU05jRUFpUUFyWVJWLUVNclExV1ZoUUcwSGZFRDBHdld1RnpF?oc=5",
@@ -3200,15 +3349,6 @@
     "also": [],
     "count": 1,
     "rarity": 0.1
-   },
-   {
-    "title": "島谷ひとみ、ライブ＆撮影会の中止を発表「施設側の都合により」 8月に大阪のイオンモールで開催予定だった",
-    "source": "山陽新聞",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRVHNtN01BWUo4T0lMWGFrOWt2QldjNkdQemJYX2NwVHBVVnU3cVhSNndMUnhnZlVndUE0MkdMV19iWmVwR1F1LWI0RnFmb0JIV1Bsb1hFdDA4MnBpMjBpTVlOak9jNVNoLXg5eVE4Zmw0OE5k?oc=5",
-    "published": "2026-12-28T06:51+09:00",
-    "also": [],
-    "count": 1,
-    "rarity": 0.15
    },
    {
     "title": "【福袋２０２７】築地銀だこの福袋は1,200円から！元日発売、鹿児島はアミュ・イオンモールなど4店",
@@ -3241,6 +3381,12 @@
  },
  "posts": {
   "agri": [
+   {
+    "title": "果樹園のスタッフ（りんご・ぶどう・みかん・梨などの摘果・袋かけ・草刈り・収穫・選果・箱詰め・直売の手伝い・パート・未経験可）の面接 想定問答40選｜脚立の足元が危ないとき、規格に迷う実を見つけたときの答え方【PDF付き】",
+    "source": "note",
+    "url": "https://note.com/serene_swift7646/n/n94c48b92312e",
+    "published": "2026-12-29T05:25+09:00"
+   },
    {
     "title": "お米は1年かけて作る ― 田んぼの仕事を、はじめての人にも分かる言葉で",
     "source": "note",
@@ -3294,15 +3440,15 @@
     "source": "note",
     "url": "https://note.com/everydaysatuma/n/n9234618b4c59",
     "published": "2026-12-29T00:58+09:00"
-   },
-   {
-    "title": "暑い国の人は、なぜ生姜を食べるのか。",
-    "source": "note",
-    "url": "https://note.com/yaq_89/n/n7024c23a3e95",
-    "published": "2026-12-29T00:17+09:00"
    }
   ],
   "aeon": [
+   {
+    "title": "少々とは、一体どれくらいなのか。",
+    "source": "note",
+    "url": "https://note.com/yohsui/n/n25404bdfea82",
+    "published": "2026-12-29T05:34+09:00"
+   },
    {
     "title": "イオンリテールのイオンネットスーパーが不正アクセスで停止中 会員の個人情報が漏れたか調査中 イオンを装う連絡に要注意",
     "source": "note",
@@ -3356,16 +3502,31 @@
     "source": "note",
     "url": "https://note.com/charm_358/n/n095727aebc65",
     "published": "2026-12-28T21:09+09:00"
-   },
-   {
-    "title": "【オタぜひ】イオンモール巡り系VTuber・静馬レイさん紹介",
-    "source": "note",
-    "url": "https://note.com/otakuno_htrgt/n/n7287d1dcce89",
-    "published": "2026-12-28T21:00+09:00"
    }
   ]
  },
  "interesting": [
+  {
+   "title": "【ボクシング】４０歳になった亀田興毅氏 経営哲学語る「経営の師匠」に学んだ、地に足のついた考え方…ロングインタビューその３",
+   "source": "au Webポータル",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yQl9hSWRFWldSaHhtREZPU09uSlM5MjhmcF94WE9TeXJvRFJKNmlaY0VIaUx5LTVXMUZCM0VFSjZaWm9qREp3ZUJsME9pa3pzQjltNENpS25Ob0dPSjdiZkF4MFRUWlQ3ekdkaVlB?oc=5",
+   "published": "2026-12-29T05:00+09:00",
+   "why": "世界初"
+  },
+  {
+   "title": "滋賀の考古学の2026年 国内最大規模の弥生時代の建物跡出土 「光秀の城」から石垣も",
+   "source": "京都新聞デジタル",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HbTlRZ2RtRFdFU09yU1p1U1NyQnlNLW83bXZEOFN5dlRVMEJzWmk4NzRiX2lzdFRCeVR4SU9Kakd6aEZuYVNyYndPclVmak5DbzBRbHdJUlc?oc=5",
+   "published": "2026-12-29T05:00+09:00",
+   "why": "考古学"
+  },
+  {
+   "title": "（ひと）丸山泰史さん シリコンバレーから「絶妙にいい加減に」と説く",
+   "source": "朝日新聞",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1taXgtbmZ2M1FtbzVqdHVHR1pRVkNXbGF6NFREWTRFU1VtUC00YWlKVHduQklNQU1XbTBUUEtPQnBDV2ZrVFN5cFJJeVg1RTc3RU1OVVdvU1diUzRD?oc=5",
+   "published": "2026-12-29T05:00+09:00",
+   "why": "ギネス記録"
+  },
   {
    "title": "胸部外科手術後の癒着が起こる仕組みを解明 胸腔内癒着を促進するマクロファージの働きを発見〔愛媛大学, 岡山大学〕",
    "source": "PR TIMES",
@@ -3388,6 +3549,13 @@
    "why": "考古学"
   },
   {
+   "title": "この現象は2027年の旧正月の初日に起こるでしょう。",
+   "source": "Vietnam.vn",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93bTJHaUdpYTkzNUhlQmNFYWlfQUVFSExNWjl6dHhIUWdzMXM4TThqLUIwaGZYV0FjdWxvYmhHck9nZU04SklBNEdndncwaW5ONnlSd18xQllkZ2xmX21XXzg4R240aDloaU9fbzF0Wk1sVzFLNVE?oc=5",
+   "published": "2026-12-29T00:06+09:00",
+   "why": "珍しい現象"
+  },
+  {
    "title": "Would Infinite Money Reveal What Came Before Inflation?｜Into the Impossible with Brian Keating",
    "source": "BigGo ファイナンス",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YT1hjd0hpcDc2M28xdXJTQ3lVWkJvRWN6Z09rb19YR0V0WjlINk1QS2JZWUJUUGE2NFZUYjY4LXVJNzU1YUZzcVhKdVkzTW9zUmVQNmdfQTJRaVNqb3c?oc=5",
@@ -3407,34 +3575,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcksybTZHOEwtVU94cjdFNUlXbmI4YjRnVWQ1TVg1dEpVSWlGbEc3S2lBVllhSEh0TXc5aWJuYVhZSlMtcUV4V0NqRFZKOVhRaEVVbkFaNzBjRjVObXd0dlpLWnkzd21ySWlIXzhOOHFkTVduLXhkVHRMV04xQkF1cNIBhgFBVV95cUxNYzg5YW50NjhPUm1uc29teDVSYUFfMG9FVnZTUExTSGVVWjY1MXdNVlpKRVQ3ZUFVU1BiaU5mT3RCZXhfQnZST1REaW9jMm9YT1VjU3dkbDFfcWFvZFNvYzIzWWRTRDB4dUJBRURfeGI0NmtmajZZZ19rSmp1QW5FR0JXNGtydw?oc=5",
    "published": "2026-12-28T21:10+09:00",
    "why": "世界初"
-  },
-  {
-   "title": "ファサ、30分公演で4億ウォン台？ 台湾企業忘年会の出演料説",
-   "source": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYVRTV0dSWldOTEx5V0N2RmwyUVMycG5fTVhQQ1k5ZFhfT0tlZlNQalZOU3cwZnFzNTZYeTVISGJOWEdWNUludmVPTnJveWRhYlJubzdnc3FtNjFmX1FUZVFxSndOQTZyMjNRamVMNDFjWmtabGdxdVZPNVZtSEhPcFZleXJ3dXJtVXp0UVpR?oc=5",
-   "published": "2026-12-28T20:18+09:00",
-   "why": "海外の話題"
-  },
-  {
-   "title": "マン島郵便局は、日食を描いた切手セットを発行した。",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVjdzFoYTRLLWJJYkNlT0hmYjk1YWVsZlVpbE9ZUHZPRDhxbG12UW5Kd1AtTERSV2lUdzZUUklVbFpvUmVGNWo1bnozRWFNaURWYzk2eDZ0VkdUUVlfLWw2ZmVVaUpNVmxpMkVTdjBtc3g0ejh6Ml9zXy1KYnhrcHk1QXNlRlZjNlJrTA?oc=5",
-   "published": "2026-12-28T19:48+09:00",
-   "why": "珍しい現象"
-  },
-  {
-   "title": "中国、2027年の有人・月探査関連8ミッションを公表 「嫦娥7号」や「神舟25号」など",
-   "source": "sorae 宇宙へのポータルサイト",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUWGtadkRjeVJYdm9qSVE1N3FnNVJIdUY0R0dUZlFqTHYxcloxZndIR0tqTzE2TzNZM2cxYlV0VHNXcWR2NjFUSTZ1bXdwakFsZnFBWWVuTzlpa1lWUnRMSTdyZ3RqQk9iaUs1Z193?oc=5",
-   "published": "2026-12-28T18:26+09:00",
-   "why": "宇宙"
-  },
-  {
-   "title": "漁師たちが、阮朝時代に作られたとみられる青銅製の大砲を発見した。",
-   "source": "Vietnam.vn",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWQ2TjB4c09TQlg3R21adDRQMEtYNnpxWnRwTi1XV0Fmd3VwMjU5X1Rzc0Y2Z0lqYk5nVDB5M0g3Vl9hQ3hJbmF0bk5ERkItOHA4Y3R2bDlDeEJoOTdkU3MxR0xmNHVVZnMzSkxNTUpPZnNXOTdIenNhNno5TTJGcFBCWTlDQXVpS2dCUHVyUVpLQnVLa08zTl9vcmtWcHhQNS1n?oc=5",
-   "published": "2026-12-28T17:38+09:00",
-   "why": "考古学"
   }
  ],
  "errors": []
